@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://gh-proxy.org/https://gh-proxy.com/https://raw.githubusercontent.com/sggc/SD-EPG/refs/heads/main/EPG/sggc-desc.xml.gz"
-#EXTINF:-1 tvg-name="导视" group-title="未分组",导视
-rtp://225.1.4.194:1244
 #EXTINF:-1 tvg-name="CCTV-1高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV1.png" group-title="未分组",CCTV-1高清
 rtp://225.1.4.73:1102
 #EXTINF:-1 tvg-name="CCTV-2高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV2.png" group-title="未分组",CCTV-2高清
