@@ -219,6 +219,8 @@ rtsp://150.138.8.132/PLTV/88888888/224/3221226834/395256487.smil
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227187/456916096.smil
 #EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/四海钓鱼.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",四海钓鱼
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227449/527408516.smil
+#EXTINF:-1 tvg-name="EETV-好享购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/好享购物.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",EETV-好享购物
+rtsp://150.138.8.132:554/PLTV/88888888/224/3221227276/505952660.smil
 #EXTINF:-1 tvg-name="财富天下" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/财富天下.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",财富天下
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226206/10000100000000060000000002936465_0.smil
 #EXTINF:-1 tvg-name="CGTN" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CGTN.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",CGTN
@@ -237,8 +239,6 @@ rtsp://150.138.8.132:554/PLTV/88888888/224/3221227109/409210246.smil
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227370/495807202.smil
 #EXTINF:-1 tvg-name="山东经济广播" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东经济广播.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",山东经济广播
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227366/490711725.smil
-#EXTINF:-1 tvg-name="生态环境" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/生态环境.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",生态环境
-rtsp://150.138.8.132:554/PLTV/88888888/224/3221227276/505952660.smil
 #EXTINF:-1 tvg-name="潍坊新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊1.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="市级频道",潍坊新闻综合
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226080/10000100000000060000000002709046_0.smil
 #EXTINF:-1 tvg-name="潍坊经济生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊2.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="市级频道",潍坊经济生活
@@ -315,9 +315,9 @@ rtsp://150.138.8.132:554/PLTV/88888888/224/3221226753/387375627.smil
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226097/10000100000000060000000002891700_0.smil
 #EXTINF:-1 tvg-name="滨州民生" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/滨州.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="市级频道",滨州民生
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226095/10000100000000060000000002891701_0.smil
-#EXTINF:-1 tvg-name="菏泽-1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/菏泽.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="市级频道",菏泽-1
+#EXTINF:-1 tvg-name="菏泽-1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/菏泽.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="山东频道",菏泽-1
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226071/10000100000000060000000002745858_0.smil
-#EXTINF:-1 tvg-name="菏泽-2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/菏泽.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="市级频道",菏泽-2
+#EXTINF:-1 tvg-name="菏泽-2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/菏泽.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="山东频道",菏泽-2
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226768/397676181.smil
 #EXTINF:-1 tvg-name="临朐综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊临朐.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="县级频道",临朐综合
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227189/429051097.smil
