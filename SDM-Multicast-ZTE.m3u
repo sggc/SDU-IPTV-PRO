@@ -217,7 +217,7 @@ http://192.168.10.1:5140/rtp/239.253.2.244:9456
 http://192.168.10.1:5140/rtp/239.253.2.132:9846
 #EXTINF:-1 tvg-name="CETV-4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/中国教育4.png" group-title="其他频道" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tstv.zte.com/10.23.223.28:8081/00/SNM/CHANNEL00000666/index.m3u8?channelid=CHANNEL00000666&startTime=${(b)10}&endTime=${(e)10}",CETV-4
 http://192.168.10.1:5140/rtp/239.253.2.198:9948
-#EXTINF:-1 tvg-name="好享购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/好享购物.png" group-title="其他频道" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tstv.zte.com/10.23.223.28:8081/00/SNM/CHANNEL00000671/index.m3u8?channelid=CHANNEL00000671&startTime=${(b)10}&endTime=${(e)10}",好享购物
+#EXTINF:-1 tvg-name="生态环境" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/生态环境.png" group-title="其他频道" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tstv.zte.com/10.23.223.28:8081/00/SNM/CHANNEL00000671/index.m3u8?channelid=CHANNEL00000671&startTime=${(b)10}&endTime=${(e)10}",生态环境
 http://192.168.10.1:5140/rtp/239.253.2.94:8630
 #EXTINF:-1 tvg-name="CGTN" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CGTN.png" group-title="其他频道" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tstv.zte.com/10.23.223.28:8081/00/SNM/CHANNEL00000352/index.m3u8?channelid=CHANNEL00000352&startTime=${(b)10}&endTime=${(e)10}",CGTN
 http://192.168.10.1:5140/rtp/239.253.2.83:9522
