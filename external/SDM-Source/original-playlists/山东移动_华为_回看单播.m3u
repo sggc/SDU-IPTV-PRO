@@ -1,0 +1,56 @@
+#EXTM3U
+# 山东移动IPTV - 华为平台 - 回看单播
+# 生成时间: 2026-11-28 13:28:38
+
+# === 卫视频道 ===
+#EXTINF:-1 group-title="卫视频道" tvg-name="东方卫视4K",东方卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="四川卫视4K",四川卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="宁夏卫视",宁夏卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="山东卫视4K",山东卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="江苏卫视4K",江苏卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="浙江卫视4K",浙江卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="深圳卫视4K",深圳卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="湖南卫视4K",湖南卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+
+# === 央视频道 ===
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV3",CCTV3
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV5",CCTV5
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV5+",CCTV5+
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV6",CCTV6
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV8",CCTV8
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+
+# === 山东频道 ===
+#EXTINF:-1 group-title="山东频道" tvg-name="山东体育",山东体育
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+
+# === 特色频道 ===
+#EXTINF:-1 group-title="特色频道" tvg-name="CHC动作电影",CHC动作电影
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+#EXTINF:-1 group-title="特色频道" tvg-name="CHC家庭影院",CHC家庭影院
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+#EXTINF:-1 group-title="特色频道" tvg-name="CHC影迷电影",CHC影迷电影
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+#EXTINF:-1 group-title="特色频道" tvg-name="优漫卡通",优漫卡通
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+#EXTINF:-1 group-title="特色频道" tvg-name="求索纪录",求索纪录
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+#EXTINF:-1 group-title="特色频道" tvg-name="精彩影视",精彩影视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+#EXTINF:-1 group-title="特色频道" tvg-name="纪实科教",纪实科教
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+#EXTINF:-1 group-title="特色频道" tvg-name="金鹰卡通",金鹰卡通
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004002/index.m3u8
+

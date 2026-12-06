@@ -245,7 +245,7 @@ class MulticastM3UProcessor:
                 '${(e)yyyyMMddHHmmss:utc}', '${(e)yyyyMMddHHmmss}'
             )
             
-            new_url = f"http://192.168.100.1:5140/rtsp/{converted_url}&r2h-seek-offset=-28800"
+            new_url = f"http://192.168.10.1:5140/rtsp/{converted_url}&r2h-seek-offset=-28800"
             return f'catchup-source="{new_url}"'
         
         pattern = r'catchup-source="rtsp://([^"]+)"'
@@ -253,7 +253,7 @@ class MulticastM3UProcessor:
     
     def convert_live_url(self, url):
         """转换直播源地址"""
-        return url.replace('http://192.168.0.1:5140/', 'http://192.168.100.1:5140/')
+        return url.replace('http://192.168.0.1:5140/', 'http://192.168.10.1:5140/')
     
     def remove_fcc_suffix(self, url):
         """删除直播源中的FCC后缀"""
@@ -289,7 +289,7 @@ class MulticastM3UProcessor:
         if catchup_count > 0:
             print("\n转换规则示例:")
             print("  原格式: rtsp://112.245.125.39:1554/...?tvdr=${{(b)yyyyMMddHHmmss:utc}}GMT-${{(e)yyyyMMddHHmmss:utc}}GMT")
-            print("  新格式: http://192.168.100.1:5140/rtsp/112.245.125.39:1554/...?tvdr=${{(b)yyyyMMddHHmmss}}GMT-${{(e)yyyyMMddHHmmss}}GMT&r2h-seek-offset=-28800")
+            print("  新格式: http://192.168.10.1:5140/rtsp/112.245.125.39:1554/...?tvdr=${{(b)yyyyMMddHHmmss}}GMT-${{(e)yyyyMMddHHmmss}}GMT&r2h-seek-offset=-28800")
     
     def generate_m3u_content(self, remove_fcc=False):
         """生成新的M3U内容"""
@@ -305,8 +305,8 @@ class MulticastM3UProcessor:
 # 4. 山东经济广播移到末尾并改为"广播频道"
 # 5. 回看源转换规则:
 #    rtsp://...${{(b)yyyyMMddHHmmss:utc}}...${{(e)yyyyMMddHHmmss:utc}}...
-#    -> http://192.168.100.1:5140/rtsp/...${{(b)yyyyMMddHHmmss}}...${{(e)yyyyMMddHHmmss}}...&r2h-seek-offset=-28800
-# 6. 直播源: 192.168.0.1 -> 192.168.100.1"""
+#    -> http://192.168.10.1:5140/rtsp/...${{(b)yyyyMMddHHmmss}}...${{(e)yyyyMMddHHmmss}}...&r2h-seek-offset=-28800
+# 6. 直播源: 192.168.0.1 -> 192.168.10.1"""
         
         if remove_fcc:
             header += "\n# 7. 移除FCC后缀: ?fcc=124.132.240.66:15970"

@@ -1,4 +1,5 @@
 #EXTM3U url-tvg="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SD-EPG/main/EPG/sggc.xml.gz"
+# 状态: 已失效（仅作历史留档）
 #EXTINF:-1 tvg-id="ch00000000000000001128" tvg-name="CCTV1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV1.png" group-title="央视频道" catchup="default" catchup-source="rtsp://60.212.114.219:1554/iptv/Tvod/iptv/001/001/ch12122514263996485740.rsc?tvdr=${(b)yyyyMMddHHmmss|UTC}GMT-${(e)yyyyMMddHHmmss|UTC}GMT" resolution="1920x1080" quality-score="41.0" quality-grade="D" ,CCTV1
 rtsp://60.212.114.219:1554/iptv/import/Tvod/iptv/001/001/ch12122514263996485740.rsc/48118_Uni.sdp
 #EXTINF:-1 tvg-id="ch00000000000000001219" tvg-name="CCTV2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV2.png" group-title="央视频道" catchup="default" catchup-source="rtsp://60.212.114.219:1554/iptv/Tvod/iptv/001/001/ch15111015505054435886.rsc?tvdr=${(b)yyyyMMddHHmmss|UTC}GMT-${(e)yyyyMMddHHmmss|UTC}GMT" resolution="1920x1080" quality-score="41.0" quality-grade="D" ,CCTV2

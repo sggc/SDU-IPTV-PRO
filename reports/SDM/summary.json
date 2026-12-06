@@ -1,0 +1,125 @@
+{
+  "raw_files": 395,
+  "raw_rows": 49688,
+  "unique_source_records": 796,
+  "platforms": {
+    "Huawei": {
+      "channels": 225,
+      "cities": [
+        "济南",
+        "淄博",
+        "临沂",
+        "济宁",
+        "泰安",
+        "德州",
+        "聊城",
+        "滨州",
+        "菏泽",
+        "枣庄",
+        "东营"
+      ],
+      "four_k": 11,
+      "fcc": {
+        "未提供FCC": 198,
+        "fcc=223.99.188.13:8027": 27
+      },
+      "catchup": 225
+    },
+    "ZTE": {
+      "channels": 173,
+      "cities": [
+        "青岛",
+        "潍坊",
+        "烟台",
+        "威海",
+        "日照"
+      ],
+      "four_k": 11,
+      "fcc": {
+        "未提供FCC": 146,
+        "fcc=223.99.189.18:8089": 26,
+        "fcc=223.99.189.16:8089": 1
+      },
+      "catchup": 151
+    }
+  },
+  "city_platforms": {
+    "济南": "Huawei",
+    "青岛": "ZTE",
+    "淄博": "Huawei",
+    "潍坊": "ZTE",
+    "烟台": "ZTE",
+    "威海": "ZTE",
+    "日照": "ZTE",
+    "临沂": "Huawei",
+    "济宁": "Huawei",
+    "泰安": "Huawei",
+    "德州": "Huawei",
+    "聊城": "Huawei",
+    "滨州": "Huawei",
+    "菏泽": "Huawei",
+    "枣庄": "Huawei",
+    "东营": "Huawei"
+  },
+  "city_playlists": 16,
+  "baseline": {
+    "http": {
+      "entries": 317,
+      "unique_names": 312
+    },
+    "rtsp": {
+      "entries": 312,
+      "unique_names": 309
+    }
+  },
+  "comparison": {
+    "http": {
+      "已有内容ID": 387,
+      "新增标清备选": 2,
+      "新增频道": 9
+    },
+    "rtsp": {
+      "已有内容ID": 249,
+      "异常回看已排除": 44,
+      "同频道新增线路": 100,
+      "新增标清备选": 2,
+      "新增频道": 3
+    }
+  },
+  "issues": 88,
+  "generated_playlists": 20,
+  "playback_tested": false,
+  "unicast_integration": {
+    "HTTP": {
+      "playlist": "SDM-Unicast.m3u",
+      "baseline_entries": 317,
+      "current_entries": 324,
+      "integrated_entries": 7,
+      "channels": [
+        "临清综合",
+        "四海钓鱼",
+        "快乐购物",
+        "莱钢综合",
+        "财富天下",
+        "龙口综合"
+      ],
+      "quality_variants": [
+        "金鹰卡通-标清"
+      ]
+    },
+    "RTSP": {
+      "playlist": "SDM-Unicast-Rtsp.m3u",
+      "baseline_entries": 312,
+      "current_entries": 316,
+      "integrated_entries": 4,
+      "channels": [
+        "滕州综合",
+        "广饶综合",
+        "龙口综合"
+      ],
+      "quality_variants": [
+        "金鹰卡通-标清"
+      ]
+    }
+  }
+}

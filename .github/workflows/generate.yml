@@ -14,11 +14,26 @@ jobs:
         with:
           python-version: '3.x'
 
+      - name: Test SDT generator
+        run: python -m unittest scripts.test_generate_sdt_telecom
+
+      - name: Merge verified SDM unicast additions
+        run: python scripts/merge_sdm_unicast_additions.py
+
       - name: Generate SDM-Unicast files
         run: python scripts/generate_sdm_unicast.py
 
-      - name: Generate SDT-Unicast files
+      - name: Generate SDM multicast platforms and source comparison
+        run: python scripts/generate_sdm_multicast.py
+
+      - name: Validate SDM multicast source mappings
+        run: python -m unittest scripts.test_generate_sdm_multicast
+
+      - name: Generate SDT playlists (Unicast, RTSP and Multicast)
         run: python scripts/generate_sdt_unicast.py
+
+      - name: Validate maintained SDT naming and ordering
+        run: python -m unittest scripts.test_align_sdt_with_mobile
 
       - name: Generate SDU-Multicast files
         run: python scripts/generate_sdu_multicast.py

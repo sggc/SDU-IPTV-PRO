@@ -1,0 +1,566 @@
+#EXTM3U
+# 山东电信IPTV - 华为平台 - 组播
+# 生成时间: 2026-11-28 08:47:38
+
+# === 临沂 ===
+#EXTINF:-1 group-title="临沂" tvg-name="临沭综合",临沭综合
+rtp://239.21.2.154:5002
+#EXTINF:-1 group-title="临沂" tvg-name="兰陵公共",兰陵公共
+rtp://239.21.2.63:5002
+#EXTINF:-1 group-title="临沂" tvg-name="兰陵综合",兰陵综合
+rtp://239.21.1.237:5002
+#EXTINF:-1 group-title="临沂" tvg-name="沂水生活",沂水生活
+rtp://239.21.2.80:5002
+#EXTINF:-1 group-title="临沂" tvg-name="沂水综合",沂水综合
+rtp://239.21.2.79:5002
+#EXTINF:-1 group-title="临沂" tvg-name="河东综合",河东综合
+rtp://239.21.2.136:5002
+#EXTINF:-1 group-title="临沂" tvg-name="莒南综合",莒南综合
+rtp://239.21.2.66:5002
+#EXTINF:-1 group-title="临沂" tvg-name="蒙阴综合",蒙阴综合
+rtp://239.21.2.23:5002
+
+# === 其他频道 ===
+#EXTINF:-1 group-title="其他频道" tvg-name="CGTN",CGTN
+rtp://239.21.2.30:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="CGTN俄语",CGTN俄语
+rtp://239.21.2.35:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="CGTN法语",CGTN法语
+rtp://239.21.2.33:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="CGTN纪录",CGTN纪录
+rtp://239.21.2.31:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="CGTN西语",CGTN西语
+rtp://239.21.2.32:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="CGTN阿语",CGTN阿语
+rtp://239.21.2.34:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="LZTV-1",LZTV-1
+rtp://239.21.2.192:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="东平新闻",东平新闻
+rtp://239.21.1.216:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="中国教育-1高清",中国教育-1高清
+rtp://239.21.2.7:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="中国教育-2",中国教育-2
+rtp://239.21.2.8:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="中国教育-4高清",中国教育-4高清
+rtp://239.21.2.129:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="临朐新闻",临朐新闻
+rtp://239.21.2.62:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="五莲综合",五莲综合
+rtp://239.21.2.191:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="任城-1",任城-1
+rtp://239.21.2.143:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="任城-2",任城-2
+rtp://239.21.2.144:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="北京纪实科教",北京纪实科教
+rtp://239.21.1.172:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="嘉祥综合",嘉祥综合
+rtp://239.21.2.84:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="四海钓鱼",四海钓鱼
+rtp://239.21.2.180:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="夏津新闻",夏津新闻
+rtp://239.21.1.106:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="安丘新闻",安丘新闻
+rtp://239.21.2.13:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="定陶TV-1",定陶TV-1
+rtp://239.21.1.244:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="寿光新闻",寿光新闻
+rtp://239.21.1.180:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="居家购物",居家购物
+rtp://239.21.1.112:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="山东广播电视台交通广播",山东广播电视台交通广播
+rtp://239.21.2.151:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="山东广播电视台经济广播",山东广播电视台经济广播
+rtp://239.21.2.148:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="山东教育卫视高清",山东教育卫视高清
+rtp://239.21.1.169:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="岱岳有线",岱岳有线
+rtp://239.21.2.139:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="崂山频道",崂山频道
+rtp://239.21.2.122:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="平原新闻",平原新闻
+rtp://239.21.1.243:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="广饶新闻",广饶新闻
+rtp://239.21.1.193:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="新泰综合",新泰综合
+rtp://239.21.1.210:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="无棣新闻",无棣新闻
+rtp://239.21.1.214:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="日照经济生活",日照经济生活
+rtp://239.21.1.80:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="曲阜新闻综合",曲阜新闻综合
+rtp://239.21.1.225:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="桓台综合频道",桓台综合频道
+rtp://239.21.1.105:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="武城新闻综合",武城新闻综合
+rtp://239.21.1.239:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="汽摩频道",汽摩频道
+rtp://239.21.2.142:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="沂源新闻",沂源新闻
+rtp://239.21.1.114:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="泰山电视频道",泰山电视频道
+rtp://239.21.2.147:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="济南鲁中频道",济南鲁中频道
+rtp://239.21.1.149:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="济宁文旅",济宁文旅
+rtp://239.21.2.20:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="牟平新闻",牟平新闻
+rtp://239.21.2.10:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="生态环境",生态环境
+rtp://239.21.2.160:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="茌平新闻",茌平新闻
+rtp://239.21.1.219:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="蓬莱新闻",蓬莱新闻
+rtp://239.21.2.56:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="诸城新闻",诸城新闻
+rtp://239.21.1.217:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="财富天下",财富天下
+rtp://239.21.1.127:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="邹城综合",邹城综合
+rtp://239.21.1.185:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="邹平新闻",邹平新闻
+rtp://239.21.1.238:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="郓城新闻",郓城新闻
+rtp://239.21.1.251:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="长清新闻",长清新闻
+rtp://239.21.1.107:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="阳信新闻",阳信新闻
+rtp://239.21.1.252:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="陵城新闻",陵城新闻
+rtp://239.21.2.24:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="青州文旅",青州文旅
+rtp://239.21.1.231:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="青州新闻",青州新闻
+rtp://239.21.1.232:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="齐鲁频道高清",齐鲁频道高清
+rtp://239.21.1.134:5002
+#EXTINF:-1 group-title="其他频道" tvg-name="龙口综合",龙口综合
+rtp://239.21.2.146:5002
+
+# === 卫视频道 ===
+#EXTINF:-1 group-title="卫视频道" tvg-name="三沙卫视",三沙卫视
+rtp://239.21.2.9:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="东南卫视",东南卫视
+rtp://239.21.1.113:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="东方卫视",东方卫视
+rtp://239.21.1.111:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="云南卫视",云南卫视
+rtp://239.21.2.86:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="兵团卫视",兵团卫视
+rtp://239.21.2.188:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="内蒙古卫视",内蒙古卫视
+rtp://239.21.2.194:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="农林卫视",农林卫视
+rtp://239.21.1.235:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="北京卫视",北京卫视
+rtp://239.21.1.88:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="厦门卫视",厦门卫视
+rtp://239.21.2.6:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="吉林卫视",吉林卫视
+rtp://239.21.2.49:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="四川卫视",四川卫视
+rtp://239.21.2.15:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="天津卫视",天津卫视
+rtp://239.21.1.165:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="宁夏卫视",宁夏卫视
+rtp://239.21.2.189:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="安徽卫视",安徽卫视
+rtp://239.21.1.159:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="山西卫视",山西卫视
+rtp://239.21.1.33:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="广东卫视",广东卫视
+rtp://239.21.1.92:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="广西卫视",广西卫视
+rtp://239.21.2.87:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="延边卫视",延边卫视
+rtp://239.21.2.137:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="新疆卫视",新疆卫视
+rtp://239.21.2.187:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="江苏卫视",江苏卫视
+rtp://239.21.1.89:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="江西卫视",江西卫视
+rtp://239.21.1.167:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="河北卫视",河北卫视
+rtp://239.21.1.168:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="河南卫视",河南卫视
+rtp://239.21.2.37:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="浙江卫视",浙江卫视
+rtp://239.21.1.90:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="海南卫视",海南卫视
+rtp://239.21.2.14:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="深圳卫视",深圳卫视
+rtp://239.21.1.93:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="湖北卫视",湖北卫视
+rtp://239.21.1.163:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="湖南卫视",湖南卫视
+rtp://239.21.1.158:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="甘肃卫视",甘肃卫视
+rtp://239.21.2.22:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="西藏卫视",西藏卫视
+rtp://239.21.2.186:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="贵州卫视",贵州卫视
+rtp://239.21.1.166:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="辽宁卫视",辽宁卫视
+rtp://239.21.1.164:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="重庆卫视",重庆卫视
+rtp://239.21.1.233:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="陕西卫视",陕西卫视
+rtp://239.21.2.193:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="青海卫视",青海卫视
+rtp://239.21.2.85:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="黑龙江卫视",黑龙江卫视
+rtp://239.21.1.91:5002
+
+# === 央视频道 ===
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV1",CCTV1
+rtp://239.21.1.120:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV10",CCTV10
+rtp://239.21.1.155:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV11",CCTV11
+rtp://239.21.2.2:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV12",CCTV12
+rtp://239.21.1.156:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV13",CCTV13
+rtp://239.21.2.3:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV14",CCTV14
+rtp://239.21.1.157:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV15",CCTV15
+rtp://239.21.2.4:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV16",CCTV16
+rtp://239.21.2.51:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV17",CCTV17
+rtp://239.21.1.186:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV2",CCTV2
+rtp://239.21.1.151:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV3",CCTV3
+rtp://239.21.2.45:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV4",CCTV4
+rtp://239.21.1.154:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV4欧洲",CCTV4欧洲
+rtp://239.21.2.28:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV4美洲",CCTV4美洲
+rtp://239.21.2.29:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV5",CCTV5
+rtp://239.21.2.46:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV5+",CCTV5+
+rtp://239.21.1.142:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV6",CCTV6
+rtp://239.21.2.47:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV7",CCTV7
+rtp://239.21.1.152:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV8",CCTV8
+rtp://239.21.2.48:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV9",CCTV9
+rtp://239.21.1.153:5002
+
+# === 威海 ===
+#EXTINF:-1 group-title="威海" tvg-name="乳山综合",乳山综合
+rtp://239.21.1.220:5002
+#EXTINF:-1 group-title="威海" tvg-name="文登综合",文登综合
+rtp://239.21.1.174:5002
+#EXTINF:-1 group-title="威海" tvg-name="荣成综合",荣成综合
+rtp://239.21.1.227:5002
+
+# === 山东频道 ===
+#EXTINF:-1 group-title="山东频道" tvg-name="山东体育",山东体育
+rtp://239.21.1.141:5002
+#EXTINF:-1 group-title="山东频道" tvg-name="山东农科",山东农科
+rtp://239.21.1.183:5002
+#EXTINF:-1 group-title="山东频道" tvg-name="山东卫视",山东卫视
+rtp://239.21.1.87:5002
+#EXTINF:-1 group-title="山东频道" tvg-name="山东少儿",山东少儿
+rtp://239.21.1.208:5002
+#EXTINF:-1 group-title="山东频道" tvg-name="山东文旅",山东文旅
+rtp://239.21.1.176:5002
+#EXTINF:-1 group-title="山东频道" tvg-name="山东新闻",山东新闻
+rtp://239.21.1.140:5002
+#EXTINF:-1 group-title="山东频道" tvg-name="山东生活",山东生活
+rtp://239.21.1.175:5002
+#EXTINF:-1 group-title="山东频道" tvg-name="山东综艺",山东综艺
+rtp://239.21.1.177:5002
+
+# === 市级频道 ===
+#EXTINF:-1 group-title="市级频道" tvg-name="东营公共",东营公共
+rtp://239.21.1.82:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="东营综合",东营综合
+rtp://239.21.1.81:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="威海新闻",威海新闻
+rtp://239.21.2.155:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="威海海洋生活",威海海洋生活
+rtp://239.21.2.156:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="德州新闻",德州新闻
+rtp://239.21.1.75:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="德州经济生活",德州经济生活
+rtp://239.21.1.76:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="日照新闻",日照新闻
+rtp://239.21.1.79:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="济南教育",济南教育
+rtp://239.21.1.133:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="济南文旅体育",济南文旅体育
+rtp://239.21.1.65:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="济南新闻",济南新闻
+rtp://239.21.1.94:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="济南生活",济南生活
+rtp://239.21.1.64:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="济南都市",济南都市
+rtp://239.21.1.63:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="济宁生活",济宁生活
+rtp://239.21.1.139:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="济宁综合",济宁综合
+rtp://239.21.2.19:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="淄博影视",淄博影视
+rtp://239.21.1.182:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="淄博文旅",淄博文旅
+rtp://239.21.1.83:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="淄博新闻综合",淄博新闻综合
+rtp://239.21.1.84:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="淄博民生",淄博民生
+rtp://239.21.1.109:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="滨州民生",滨州民生
+rtp://239.21.1.119:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="滨州综合",滨州综合
+rtp://239.21.1.118:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="潍坊公共",潍坊公共
+rtp://239.21.2.88:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="潍坊新闻",潍坊新闻
+rtp://239.21.1.77:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="潍坊科教文化",潍坊科教文化
+rtp://239.21.2.89:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="潍坊经济生活",潍坊经济生活
+rtp://239.21.1.78:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="烟台公共",烟台公共
+rtp://239.21.1.117:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="烟台影视",烟台影视
+rtp://239.21.1.204:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="烟台新闻",烟台新闻
+rtp://239.21.1.116:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="烟台经济科技",烟台经济科技
+rtp://239.21.1.205:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="聊城民生",聊城民生
+rtp://239.21.1.254:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="聊城综合",聊城综合
+rtp://239.21.1.253:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="菏泽新闻",菏泽新闻
+rtp://239.21.1.103:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="菏泽生活",菏泽生活
+rtp://239.21.2.18:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="青岛QTV-1",青岛QTV-1
+rtp://239.21.1.69:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="青岛QTV-2",青岛QTV-2
+rtp://239.21.1.70:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="青岛QTV-3",青岛QTV-3
+rtp://239.21.1.71:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="青岛QTV-4",青岛QTV-4
+rtp://239.21.1.72:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="青岛QTV-5",青岛QTV-5
+rtp://239.21.1.74:5002
+
+# === 德州 ===
+#EXTINF:-1 group-title="德州" tvg-name="临邑综合",临邑综合
+rtp://239.21.2.130:5002
+#EXTINF:-1 group-title="德州" tvg-name="夏津公共",夏津公共
+rtp://239.21.1.102:5002
+#EXTINF:-1 group-title="德州" tvg-name="宁津综合",宁津综合
+rtp://239.21.2.50:5002
+#EXTINF:-1 group-title="德州" tvg-name="禹城综合",禹城综合
+rtp://239.21.1.241:5002
+#EXTINF:-1 group-title="德州" tvg-name="禹城综艺",禹城综艺
+rtp://239.21.1.242:5002
+#EXTINF:-1 group-title="德州" tvg-name="齐河综合",齐河综合
+rtp://239.21.1.230:5002
+
+# === 日照 ===
+#EXTINF:-1 group-title="日照" tvg-name="岚山综合",岚山综合
+rtp://239.21.1.209:5002
+#EXTINF:-1 group-title="日照" tvg-name="莒县综合",莒县综合
+rtp://239.21.1.236:5002
+
+# === 泰安 ===
+#EXTINF:-1 group-title="泰安" tvg-name="宁阳影视",宁阳影视
+rtp://239.21.1.144:5002
+#EXTINF:-1 group-title="泰安" tvg-name="宁阳综合",宁阳综合
+rtp://239.21.1.143:5002
+#EXTINF:-1 group-title="泰安" tvg-name="新泰乡村",新泰乡村
+rtp://239.21.1.248:5002
+#EXTINF:-1 group-title="泰安" tvg-name="肥城综合",肥城综合
+rtp://239.21.2.161:5002
+
+# === 济南 ===
+#EXTINF:-1 group-title="济南" tvg-name="历城综合",历城综合
+rtp://239.21.2.132:5002
+#EXTINF:-1 group-title="济南" tvg-name="商河综合",商河综合
+rtp://239.21.2.53:5002
+#EXTINF:-1 group-title="济南" tvg-name="平阴综合",平阴综合
+rtp://239.21.1.221:5002
+#EXTINF:-1 group-title="济南" tvg-name="济阳综合",济阳综合
+rtp://239.21.1.187:5002
+
+# === 济宁 ===
+#EXTINF:-1 group-title="济宁" tvg-name="兖州新闻",兖州新闻
+rtp://239.21.1.224:5002
+#EXTINF:-1 group-title="济宁" tvg-name="梁山综合",梁山综合
+rtp://239.21.2.12:5002
+#EXTINF:-1 group-title="济宁" tvg-name="汶上综合",汶上综合
+rtp://239.21.2.175:5002
+#EXTINF:-1 group-title="济宁" tvg-name="鱼台新闻",鱼台新闻
+rtp://239.21.2.134:5002
+#EXTINF:-1 group-title="济宁" tvg-name="鱼台生活",鱼台生活
+rtp://239.21.2.135:5002
+
+# === 淄博 ===
+#EXTINF:-1 group-title="淄博" tvg-name="周村新闻",周村新闻
+rtp://239.21.2.150:5002
+#EXTINF:-1 group-title="淄博" tvg-name="张店综合",张店综合
+rtp://239.21.2.138:5002
+#EXTINF:-1 group-title="淄博" tvg-name="淄川新闻",淄川新闻
+rtp://239.21.1.160:5002
+#EXTINF:-1 group-title="淄博" tvg-name="高青综合",高青综合
+rtp://239.21.2.140:5002
+
+# === 滨州 ===
+#EXTINF:-1 group-title="滨州" tvg-name="惠民综合",惠民综合
+rtp://239.21.1.181:5002
+#EXTINF:-1 group-title="滨州" tvg-name="沾化综合",沾化综合
+rtp://239.21.1.226:5002
+
+# === 潍坊 ===
+#EXTINF:-1 group-title="潍坊" tvg-name="寿光蔬菜",寿光蔬菜
+rtp://239.21.1.218:5002
+#EXTINF:-1 group-title="潍坊" tvg-name="昌乐新闻",昌乐新闻
+rtp://239.21.1.245:5002
+#EXTINF:-1 group-title="潍坊" tvg-name="昌邑综合",昌邑综合
+rtp://239.21.2.27:5002
+#EXTINF:-1 group-title="潍坊" tvg-name="潍坊高新",潍坊高新
+rtp://239.21.2.131:5002
+#EXTINF:-1 group-title="潍坊" tvg-name="高密综合",高密综合
+rtp://239.21.2.59:5002
+
+# === 烟台 ===
+#EXTINF:-1 group-title="烟台" tvg-name="招远综合",招远综合
+rtp://239.21.2.145:5002
+#EXTINF:-1 group-title="烟台" tvg-name="栖霞综合",栖霞综合
+rtp://239.21.1.229:5002
+#EXTINF:-1 group-title="烟台" tvg-name="海阳综合",海阳综合
+rtp://239.21.2.64:5002
+#EXTINF:-1 group-title="烟台" tvg-name="海阳综艺",海阳综艺
+rtp://239.21.2.65:5002
+#EXTINF:-1 group-title="烟台" tvg-name="牟平生活",牟平生活
+rtp://239.21.2.11:5002
+#EXTINF:-1 group-title="烟台" tvg-name="长岛综合",长岛综合
+rtp://239.21.2.52:5002
+
+# === 特色频道 ===
+#EXTINF:-1 group-title="特色频道" tvg-name="CHC动作电影",CHC动作电影
+rtp://239.21.2.128:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="CHC家庭影院",CHC家庭影院
+rtp://239.21.2.126:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="CHC影迷电影",CHC影迷电影
+rtp://239.21.2.127:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="东方财经",东方财经
+rtp://239.21.2.108:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="中国交通",中国交通
+rtp://239.21.1.115:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="乐游",乐游
+rtp://239.21.2.104:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="书画",书画
+rtp://239.21.2.111:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="优优宝贝",优优宝贝
+rtp://239.21.2.94:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="优漫卡通",优漫卡通
+rtp://239.21.1.50:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="动漫秀场",动漫秀场
+rtp://239.21.2.92:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="卡酷少儿",卡酷少儿
+rtp://239.21.2.120:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="嘉佳卡通",嘉佳卡通
+rtp://239.21.2.5:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="快乐垂钓",快乐垂钓
+rtp://239.21.2.97:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="文物宝库",文物宝库
+rtp://239.21.2.109:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="梨园",梨园
+rtp://239.21.2.101:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="武术世界",武术世界
+rtp://239.21.2.96:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="求索纪录",求索纪录
+rtp://239.21.2.159:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="法治天地",法治天地
+rtp://239.21.2.105:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="游戏风云",游戏风云
+rtp://239.21.2.107:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="环球旅游",环球旅游
+rtp://239.21.2.115:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="生活时尚",生活时尚
+rtp://239.21.2.103:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="精彩影视",精彩影视
+rtp://239.21.2.91:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="都市剧场",都市剧场
+rtp://239.21.2.90:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="金色学堂",金色学堂
+rtp://239.21.2.102:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="金鹰卡通",金鹰卡通
+rtp://239.21.2.121:5002
+#EXTINF:-1 group-title="特色频道" tvg-name="金鹰纪实",金鹰纪实
+rtp://239.21.1.170:5002
+
+# === 聊城 ===
+#EXTINF:-1 group-title="聊城" tvg-name="东昌综合",东昌综合
+rtp://239.21.2.190:5002
+#EXTINF:-1 group-title="聊城" tvg-name="东阿综合",东阿综合
+rtp://239.21.2.61:5002
+#EXTINF:-1 group-title="聊城" tvg-name="临清综合",临清综合
+rtp://239.21.2.123:5002
+#EXTINF:-1 group-title="聊城" tvg-name="冠县综合",冠县综合
+rtp://239.21.2.149:5002
+#EXTINF:-1 group-title="聊城" tvg-name="莘县综合",莘县综合
+rtp://239.21.1.211:5002
+
+# === 菏泽 ===
+#EXTINF:-1 group-title="菏泽" tvg-name="东明新闻",东明新闻
+rtp://239.21.1.246:5002
+#EXTINF:-1 group-title="菏泽" tvg-name="单县综合",单县综合
+rtp://239.21.2.21:5002
+#EXTINF:-1 group-title="菏泽" tvg-name="巨野新闻",巨野新闻
+rtp://239.21.1.215:5002
+#EXTINF:-1 group-title="菏泽" tvg-name="鄄城综合",鄄城综合
+rtp://239.21.2.141:5002
+
+# === 青岛 ===
+#EXTINF:-1 group-title="青岛" tvg-name="胶州综合",胶州综合
+rtp://239.21.2.60:5002
+#EXTINF:-1 group-title="青岛" tvg-name="莱西综合",莱西综合
+rtp://239.21.1.247:5002
+#EXTINF:-1 group-title="青岛" tvg-name="平度综合",平度综合
+rtp://239.21.1.228:5002
+#EXTINF:-1 group-title="青岛" tvg-name="黄岛生活",黄岛生活
+rtp://239.21.2.58:5002
+#EXTINF:-1 group-title="青岛" tvg-name="黄岛综合",黄岛综合
+rtp://239.21.2.57:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV-4K 超高清",CCTV-4K 超高清
+rtp://239.21.2.152:5002
+#EXTINF:-1 group-title="央视频道" tvg-name="CCTV-16 4K",CCTV-16 4K
+rtp://239.21.2.195:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="湖南卫视-4K",湖南卫视-4K
+rtp://239.21.2.181:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="浙江卫视-4K",浙江卫视-4K
+rtp://239.21.2.182:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="江苏卫视-4K",江苏卫视-4K
+rtp://239.21.2.183:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="东方卫视-4K",东方卫视-4K
+rtp://239.21.2.184:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="北京卫视-4K",北京卫视-4K
+rtp://239.21.2.172:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="广东卫视-4K",广东卫视-4K
+rtp://239.21.2.173:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="深圳卫视-4K",深圳卫视-4K
+rtp://239.21.2.174:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="山东卫视-4K",山东卫视-4K
+rtp://239.21.2.179:5002
+#EXTINF:-1 group-title="卫视频道" tvg-name="四川卫视-4K",四川卫视-4K
+rtp://239.21.2.185:5002
+#EXTINF:-1 group-title="济宁" tvg-name="济宁高新区",济宁高新区
+rtp://239.21.2.83:5002
+#EXTINF:-1 group-title="市级频道" tvg-name="济南文旅体育",济南文旅体育
+rtp://239.21.1.65:5002
+#EXTINF:-1 group-title="山东频道" tvg-name="山东海洋频道",山东海洋频道
+rtp://239.21.2.119:5002
+

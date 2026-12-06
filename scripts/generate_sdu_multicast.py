@@ -1,6 +1,5 @@
 import re
 import os
-import shutil
 from pathlib import Path
 
 BASE_DIR = Path(r".")
@@ -42,36 +41,36 @@ FCC_CONFIG = {
 
 CITY_CHANNELS = {
     "潍坊": [
-        {"extinf": '#EXTINF:-1 tvg-name="潍坊新闻综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊1.png", 潍坊新闻综合', "url": "http://192.168.100.1:5140/rtp/239.253.246.253:8000"},
-        {"extinf": '#EXTINF:-1 tvg-name="潍坊经济生活" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊2.png", 潍坊经济生活', "url": "http://192.168.100.1:5140/rtp/239.253.246.254:8000"},
-        {"extinf": '#EXTINF:-1 tvg-name="潍坊公共" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊3.png", 潍坊公共', "url": "http://192.168.100.1:5140/rtp/239.253.246.242:8000"},
-        {"extinf": '#EXTINF:-1 tvg-name="潍坊科教文化" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊4.png", 潍坊科教文化', "url": "http://192.168.100.1:5140/rtp/239.253.246.241:8000"},
-        {"extinf": '#EXTINF:-1 tvg-name="奎文电视台" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊奎文.png", 奎文电视台', "url": "http://192.168.100.1:5140/rtp/239.253.246.250:8000"},
-        {"extinf": '#EXTINF:-1 tvg-name="临朐综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊临朐.png", 临朐综合', "url": "http://192.168.100.1:5140/rtp/239.253.246.240:8000"},
-        {"extinf": '#EXTINF:-1 tvg-name="昌乐综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊昌乐.png", 昌乐综合', "url": "http://192.168.100.1:5140/rtp/239.253.246.251:8000"},
-        {"extinf": '#EXTINF:-1 tvg-name="青州综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊青州.png", 青州综合', "url": "http://192.168.100.1:5140/rtp/239.253.246.247:8000"},
-        {"extinf": '#EXTINF:-1 tvg-name="青州文化旅游" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊青州文旅.png", 青州文化旅游', "url": "http://192.168.100.1:5140/rtp/239.253.246.246:8000"},
-        {"extinf": '#EXTINF:-1 tvg-name="诸城综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊诸城.png", 诸城综合', "url": "http://192.168.100.1:5140/rtp/239.253.246.249:8000"},
-        {"extinf": '#EXTINF:-1 tvg-name="寿光综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊寿光.png", 寿光综合', "url": "http://192.168.100.1:5140/rtp/239.253.246.252:8000"},
-        {"extinf": '#EXTINF:-1 tvg-name="寿光蔬菜" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊寿光蔬菜.png", 寿光蔬菜', "url": "http://192.168.100.1:5140/rtp/239.253.246.248:8000"},
-        {"extinf": '#EXTINF:-1 tvg-name="安丘综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊安丘.png", 安丘综合', "url": "http://192.168.100.1:5140/rtp/239.253.246.245:8000"},
-        {"extinf": '#EXTINF:-1 tvg-name="高密综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊高密.png", 高密综合', "url": "http://192.168.100.1:5140/rtp/239.253.246.243:8000"},
-        {"extinf": '#EXTINF:-1 tvg-name="昌邑综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊昌邑.png", 昌邑综合', "url": "http://192.168.100.1:5140/rtp/239.253.246.244:8000"},
+        {"extinf": '#EXTINF:-1 tvg-name="潍坊新闻综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊1.png", 潍坊新闻综合', "url": "http://192.168.10.1:5140/rtp/239.253.246.253:8000"},
+        {"extinf": '#EXTINF:-1 tvg-name="潍坊经济生活" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊2.png", 潍坊经济生活', "url": "http://192.168.10.1:5140/rtp/239.253.246.254:8000"},
+        {"extinf": '#EXTINF:-1 tvg-name="潍坊公共" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊3.png", 潍坊公共', "url": "http://192.168.10.1:5140/rtp/239.253.246.242:8000"},
+        {"extinf": '#EXTINF:-1 tvg-name="潍坊科教文化" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊4.png", 潍坊科教文化', "url": "http://192.168.10.1:5140/rtp/239.253.246.241:8000"},
+        {"extinf": '#EXTINF:-1 tvg-name="奎文电视台" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊奎文.png", 奎文电视台', "url": "http://192.168.10.1:5140/rtp/239.253.246.250:8000"},
+        {"extinf": '#EXTINF:-1 tvg-name="临朐综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊临朐.png", 临朐综合', "url": "http://192.168.10.1:5140/rtp/239.253.246.240:8000"},
+        {"extinf": '#EXTINF:-1 tvg-name="昌乐综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊昌乐.png", 昌乐综合', "url": "http://192.168.10.1:5140/rtp/239.253.246.251:8000"},
+        {"extinf": '#EXTINF:-1 tvg-name="青州综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊青州.png", 青州综合', "url": "http://192.168.10.1:5140/rtp/239.253.246.247:8000"},
+        {"extinf": '#EXTINF:-1 tvg-name="青州文化旅游" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊青州文旅.png", 青州文化旅游', "url": "http://192.168.10.1:5140/rtp/239.253.246.246:8000"},
+        {"extinf": '#EXTINF:-1 tvg-name="诸城综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊诸城.png", 诸城综合', "url": "http://192.168.10.1:5140/rtp/239.253.246.249:8000"},
+        {"extinf": '#EXTINF:-1 tvg-name="寿光综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊寿光.png", 寿光综合', "url": "http://192.168.10.1:5140/rtp/239.253.246.252:8000"},
+        {"extinf": '#EXTINF:-1 tvg-name="寿光蔬菜" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊寿光蔬菜.png", 寿光蔬菜', "url": "http://192.168.10.1:5140/rtp/239.253.246.248:8000"},
+        {"extinf": '#EXTINF:-1 tvg-name="安丘综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊安丘.png", 安丘综合', "url": "http://192.168.10.1:5140/rtp/239.253.246.245:8000"},
+        {"extinf": '#EXTINF:-1 tvg-name="高密综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊高密.png", 高密综合', "url": "http://192.168.10.1:5140/rtp/239.253.246.243:8000"},
+        {"extinf": '#EXTINF:-1 tvg-name="昌邑综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/潍坊昌邑.png", 昌邑综合', "url": "http://192.168.10.1:5140/rtp/239.253.246.244:8000"},
     ],
     "青岛": [
-        {"extinf": '#EXTINF:-1 tvg-name="青岛QTV-1" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/QTV1.png", QTV1', "url": "http://192.168.100.1:5140/rtp/239.253.254.249:8000?fcc=124.132.240.66:15970"},
-        {"extinf": '#EXTINF:-1 tvg-name="青岛QTV-2" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/QTV2.png", QTV2', "url": "http://192.168.100.1:5140/rtp/239.253.254.250:8000?fcc=124.132.240.66:15970"},
-        {"extinf": '#EXTINF:-1 tvg-name="青岛QTV-3" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/QTV3.png", QTV3', "url": "http://192.168.100.1:5140/rtp/239.253.254.251:8000?fcc=124.132.240.66:15970"},
-        {"extinf": '#EXTINF:-1 tvg-name="青岛QTV-4" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/QTV4.png", QTV4', "url": "http://192.168.100.1:5140/rtp/239.253.254.252:8000?fcc=124.132.240.66:15970"},
-        {"extinf": '#EXTINF:-1 tvg-name="青岛QTV-5" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/QTV5.png", QTV5', "url": "http://192.168.100.1:5140/rtp/239.253.254.253:8000?fcc=124.132.240.66:15970"},
-        {"extinf": '#EXTINF:-1 tvg-name="青岛QTV-6" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/QTV6.png", QTV6', "url": "http://192.168.100.1:5140/rtp/239.253.254.254:8000?fcc=124.132.240.66:15970"},
-        {"extinf": '#EXTINF:-1 tvg-name="崂山综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/青岛崂山.png", 崂山', "url": "http://192.168.100.1:5140/rtp/239.253.254.242:8000?fcc=124.132.240.66:15970"},
-        {"extinf": '#EXTINF:-1 tvg-name="西海岸新闻" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/青岛西海岸.png", 西海岸新闻', "url": "http://192.168.100.1:5140/rtp/239.253.254.243:8000?fcc=124.132.240.66:15970"},
-        {"extinf": '#EXTINF:-1 tvg-name="西海岸生活" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/青岛西海岸.png", 西海岸生活', "url": "http://192.168.100.1:5140/rtp/239.253.254.244:8000?fcc=124.132.240.66:15970"},
-        {"extinf": '#EXTINF:-1 tvg-name="即墨综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/青岛即墨.png", 即墨', "url": "http://192.168.100.1:5140/rtp/239.253.254.245:8000?fcc=124.132.240.66:15970"},
-        {"extinf": '#EXTINF:-1 tvg-name="青岛胶州" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/青岛胶州.png", 胶州综合', "url": "http://192.168.100.1:5140/rtp/239.253.254.246:8000?fcc=124.132.240.66:15970"},
-        {"extinf": '#EXTINF:-1 tvg-name="莱西综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/青岛莱西.png", 莱西综合', "url": "http://192.168.100.1:5140/rtp/239.253.254.247:8000?fcc=124.132.240.66:15970"},
-        {"extinf": '#EXTINF:-1 tvg-name="平度综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/青岛平度.png", 平度电视台', "url": "http://192.168.100.1:5140/rtp/239.253.254.248:8000?fcc=124.132.240.66:15970"},
+        {"extinf": '#EXTINF:-1 tvg-name="青岛QTV-1" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/QTV1.png", QTV1', "url": "http://192.168.10.1:5140/rtp/239.253.254.249:8000?fcc=124.132.240.66:15970"},
+        {"extinf": '#EXTINF:-1 tvg-name="青岛QTV-2" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/QTV2.png", QTV2', "url": "http://192.168.10.1:5140/rtp/239.253.254.250:8000?fcc=124.132.240.66:15970"},
+        {"extinf": '#EXTINF:-1 tvg-name="青岛QTV-3" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/QTV3.png", QTV3', "url": "http://192.168.10.1:5140/rtp/239.253.254.251:8000?fcc=124.132.240.66:15970"},
+        {"extinf": '#EXTINF:-1 tvg-name="青岛QTV-4" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/QTV4.png", QTV4', "url": "http://192.168.10.1:5140/rtp/239.253.254.252:8000?fcc=124.132.240.66:15970"},
+        {"extinf": '#EXTINF:-1 tvg-name="青岛QTV-5" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/QTV5.png", QTV5', "url": "http://192.168.10.1:5140/rtp/239.253.254.253:8000?fcc=124.132.240.66:15970"},
+        {"extinf": '#EXTINF:-1 tvg-name="青岛QTV-6" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/QTV6.png", QTV6', "url": "http://192.168.10.1:5140/rtp/239.253.254.254:8000?fcc=124.132.240.66:15970"},
+        {"extinf": '#EXTINF:-1 tvg-name="崂山综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/青岛崂山.png", 崂山', "url": "http://192.168.10.1:5140/rtp/239.253.254.242:8000?fcc=124.132.240.66:15970"},
+        {"extinf": '#EXTINF:-1 tvg-name="西海岸新闻" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/青岛西海岸.png", 西海岸新闻', "url": "http://192.168.10.1:5140/rtp/239.253.254.243:8000?fcc=124.132.240.66:15970"},
+        {"extinf": '#EXTINF:-1 tvg-name="西海岸生活" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/青岛西海岸.png", 西海岸生活', "url": "http://192.168.10.1:5140/rtp/239.253.254.244:8000?fcc=124.132.240.66:15970"},
+        {"extinf": '#EXTINF:-1 tvg-name="即墨综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/青岛即墨.png", 即墨', "url": "http://192.168.10.1:5140/rtp/239.253.254.245:8000?fcc=124.132.240.66:15970"},
+        {"extinf": '#EXTINF:-1 tvg-name="青岛胶州" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/青岛胶州.png", 胶州综合', "url": "http://192.168.10.1:5140/rtp/239.253.254.246:8000?fcc=124.132.240.66:15970"},
+        {"extinf": '#EXTINF:-1 tvg-name="莱西综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/青岛莱西.png", 莱西综合', "url": "http://192.168.10.1:5140/rtp/239.253.254.247:8000?fcc=124.132.240.66:15970"},
+        {"extinf": '#EXTINF:-1 tvg-name="平度综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/青岛平度.png", 平度电视台', "url": "http://192.168.10.1:5140/rtp/239.253.254.248:8000?fcc=124.132.240.66:15970"},
     ],
     "泰安": [
         {"extinf": '#EXTINF:-1 tvg-name="泰安综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/泰安.png", 泰安综合', "url": "http://192.168.0.1:5140/rtp/239.253.240.252:8000?fcc=124.132.240.66:15970"},
@@ -99,12 +98,12 @@ CITY_CHANNELS = {
         {"extinf": '#EXTINF:-1 tvg-name="历城综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/济南历城.png", 历城综合', "url": "http://192.168.9.1:5140/rtp/239.253.242.253:8000"},
     ],
     "菏泽": [
-    {"extinf": '#EXTINF:-1 tvg-name="菏泽一套" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/菏泽1.png", 菏泽一套', "url": "http://192.168.100.1:5140/rtp/239.253.236.254:8000"},
-    {"extinf": '#EXTINF:-1 tvg-name="菏泽二套" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/菏泽2.png", 菏泽二套', "url": "http://192.168.100.1:5140/rtp/239.253.236.253:8000"},
-    {"extinf": '#EXTINF:-1 tvg-name="郓城综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/菏泽郓城.png", 郓城综合', "url": "http://192.168.100.1:5140/rtp/239.253.236.249:8000"},
-    {"extinf": '#EXTINF:-1 tvg-name="单县综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/菏泽单县.png", 单县综合', "url": "http://192.168.100.1:5140/rtp/239.253.236.250:8000"},
-    {"extinf": '#EXTINF:-1 tvg-name="定陶TV-1" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/菏泽定陶.png", 定陶TV-1', "url": "http://192.168.100.1:5140/rtp/239.253.236.251:8000"},
-    {"extinf": '#EXTINF:-1 tvg-name="鄄城综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/菏泽鄄城.png", 鄄城综合', "url": "http://192.168.100.1:5140/rtp/239.253.236.248:8000"},    
+    {"extinf": '#EXTINF:-1 tvg-name="菏泽一套" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/菏泽1.png", 菏泽一套', "url": "http://192.168.10.1:5140/rtp/239.253.236.254:8000"},
+    {"extinf": '#EXTINF:-1 tvg-name="菏泽二套" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/菏泽2.png", 菏泽二套', "url": "http://192.168.10.1:5140/rtp/239.253.236.253:8000"},
+    {"extinf": '#EXTINF:-1 tvg-name="郓城综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/菏泽郓城.png", 郓城综合', "url": "http://192.168.10.1:5140/rtp/239.253.236.249:8000"},
+    {"extinf": '#EXTINF:-1 tvg-name="单县综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/菏泽单县.png", 单县综合', "url": "http://192.168.10.1:5140/rtp/239.253.236.250:8000"},
+    {"extinf": '#EXTINF:-1 tvg-name="定陶TV-1" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/菏泽定陶.png", 定陶TV-1', "url": "http://192.168.10.1:5140/rtp/239.253.236.251:8000"},
+    {"extinf": '#EXTINF:-1 tvg-name="鄄城综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/菏泽鄄城.png", 鄄城综合', "url": "http://192.168.10.1:5140/rtp/239.253.236.248:8000"},
 ],
     "淄博": [],
     "烟台": [],
@@ -151,12 +150,9 @@ def replace_ip_segment(url, city_code, fcc=None):
     return url
 
 def generate_sdu_multicast():
-    if os.path.exists(OUTPUT_DIR):
-        shutil.rmtree(OUTPUT_DIR)
+    os.makedirs(OUTPUT_DIR, exist_ok=True)
 
     all_channels = parse_m3u()
-
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
 
     all_known_channel_names = set()
     for channels in CITY_CHANNELS.values():

@@ -1,0 +1,17 @@
+﻿city,platform,source_prefixes,playlist
+济南,Huawei,001;027,SDM-Multicast-Huawei/SDM-Multicast-Huawei-Jinan.m3u
+青岛,ZTE,002;020,SDM-Multicast-ZTE/SDM-Multicast-ZTE-Qingdao.m3u
+淄博,Huawei,005;018,SDM-Multicast-Huawei/SDM-Multicast-Huawei-Zibo.m3u
+潍坊,ZTE,006;025,SDM-Multicast-ZTE/SDM-Multicast-ZTE-Weifang.m3u
+烟台,ZTE,003;024,SDM-Multicast-ZTE/SDM-Multicast-ZTE-Yantai.m3u
+威海,ZTE,004;032,SDM-Multicast-ZTE/SDM-Multicast-ZTE-Weihai.m3u
+日照,ZTE,007;030,SDM-Multicast-ZTE/SDM-Multicast-ZTE-Rizhao.m3u
+临沂,Huawei,014;033,SDM-Multicast-Huawei/SDM-Multicast-Huawei-Linyi.m3u
+济宁,Huawei,010;019,SDM-Multicast-Huawei/SDM-Multicast-Huawei-Jining.m3u
+泰安,Huawei,008;028,SDM-Multicast-Huawei/SDM-Multicast-Huawei-Taian.m3u
+德州,Huawei,009;031,SDM-Multicast-Huawei/SDM-Multicast-Huawei-Dezhou.m3u
+聊城,Huawei,011;023,SDM-Multicast-Huawei/SDM-Multicast-Huawei-Liaocheng.m3u
+滨州,Huawei,013;026,SDM-Multicast-Huawei/SDM-Multicast-Huawei-Binzhou.m3u
+菏泽,Huawei,012;021,SDM-Multicast-Huawei/SDM-Multicast-Huawei-Heze.m3u
+枣庄,Huawei,016;029,SDM-Multicast-Huawei/SDM-Multicast-Huawei-Zaozhuang.m3u
+东营,Huawei,015;034,SDM-Multicast-Huawei/SDM-Multicast-Huawei-Dongying.m3u

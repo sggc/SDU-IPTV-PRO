@@ -1,0 +1,63 @@
+{
+  "reference": {
+    "SDM-Unicast.m3u": "aab7edcc912bf5203eb8052e10766489a7eabf176edbc05310c0cfc537feb0f6",
+    "SDM-Unicast-Rtsp.m3u": "e319369d394b1551e9f81c0402590657f31d26975445d8c1d97e4286c9c1b1c5"
+  },
+  "inputs": {
+    "SDT-Unicast.m3u": "f71979c2454530c83b6e155c78f7f17c41a97feff8323b1f08a9fe54dc42c7d8",
+    "SDT-Unicast-Rtsp.m3u": "3b0a87c02fa935ac1259ca65d9c9ce7f1953ef2729baba2dd89780e681c586e1",
+    "SDT-Multicast.m3u": "c41d90fa0887017c9a46daa937525b2d03d301562d7ce4f5df593abbbe6245f9"
+  },
+  "modes": {
+    "unicast": {
+      "entries": 258,
+      "renamed": 53,
+      "reordered": 227,
+      "http_matches": 256,
+      "four_k": 10,
+      "unique_urls": 258,
+      "protocols": {
+        "http": 252,
+        "rtsp": 6
+      },
+      "telecom_only": [
+        "山东海洋频道",
+        "济宁高新区"
+      ]
+    },
+    "rtsp": {
+      "entries": 258,
+      "renamed": 53,
+      "reordered": 227,
+      "http_matches": 258,
+      "four_k": 11,
+      "unique_urls": 238,
+      "protocols": {
+        "rtsp": 258
+      },
+      "telecom_only": []
+    },
+    "multicast": {
+      "entries": 265,
+      "renamed": 53,
+      "reordered": 234,
+      "http_matches": 263,
+      "four_k": 16,
+      "unique_urls": 265,
+      "protocols": {
+        "http": 265
+      },
+      "telecom_only": [
+        "山东海洋频道",
+        "济宁高新区"
+      ]
+    }
+  },
+  "city_playlists": 48,
+  "validation": {
+    "record_multisets_preserved": true,
+    "mobile_http_order_monotonic": true,
+    "city_group_only": true
+  },
+  "playback_tested": false
+}

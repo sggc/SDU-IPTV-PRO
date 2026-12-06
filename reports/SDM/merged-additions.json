@@ -1,0 +1,107 @@
+{
+  "capture_date": "2026-11-28",
+  "playback_tested": false,
+  "modes": {
+    "HTTP": {
+      "playlist": "SDM-Unicast.m3u",
+      "baseline_entries": 317,
+      "current_entries": 324,
+      "integrated_entries": 7,
+      "channels": [
+        "临清综合",
+        "四海钓鱼",
+        "快乐购物",
+        "莱钢综合",
+        "财富天下",
+        "龙口综合"
+      ],
+      "quality_variants": [
+        "金鹰卡通-标清"
+      ],
+      "entries": [
+        {
+          "name": "临清综合",
+          "url": "http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001103/index.m3u8",
+          "platform": "Huawei",
+          "source": "reports/SDM/SDM-New-HTTP-Huawei.m3u"
+        },
+        {
+          "name": "四海钓鱼",
+          "url": "http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000674/index.m3u8",
+          "platform": "Huawei",
+          "source": "reports/SDM/SDM-New-HTTP-Huawei.m3u"
+        },
+        {
+          "name": "快乐购物",
+          "url": "http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000709/index.m3u8",
+          "platform": "Huawei",
+          "source": "reports/SDM/SDM-New-HTTP-Huawei.m3u"
+        },
+        {
+          "name": "莱钢综合",
+          "url": "http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001115/index.m3u8",
+          "platform": "Huawei",
+          "source": "reports/SDM/SDM-New-HTTP-Huawei.m3u"
+        },
+        {
+          "name": "财富天下",
+          "url": "http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000607/index.m3u8",
+          "platform": "Huawei",
+          "source": "reports/SDM/SDM-New-HTTP-Huawei.m3u"
+        },
+        {
+          "name": "金鹰卡通-标清",
+          "url": "http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000047/index.m3u8",
+          "platform": "Huawei",
+          "source": "reports/SDM/SDM-New-HTTP-Huawei.m3u"
+        },
+        {
+          "name": "龙口综合",
+          "url": "http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com/10.23.223.28:8081/00/SNM/CHANNEL00001005/index.m3u8",
+          "platform": "ZTE",
+          "source": "reports/SDM/SDM-New-HTTP-ZTE.m3u"
+        }
+      ]
+    },
+    "RTSP": {
+      "playlist": "SDM-Unicast-Rtsp.m3u",
+      "baseline_entries": 312,
+      "current_entries": 316,
+      "integrated_entries": 4,
+      "channels": [
+        "滕州综合",
+        "广饶综合",
+        "龙口综合"
+      ],
+      "quality_variants": [
+        "金鹰卡通-标清"
+      ],
+      "entries": [
+        {
+          "name": "滕州综合",
+          "url": "rtsp://223.99.188.13/PLTV/88888888/224/3221226349/10000100000000060000000003131620_0.smil",
+          "platform": "Huawei",
+          "source": "reports/SDM/SDM-New-RTSP-Huawei.m3u"
+        },
+        {
+          "name": "广饶综合",
+          "url": "rtsp://223.99.188.13/PLTV/88888888/224/3221226598/10000100000000060000000003823504_0.smil",
+          "platform": "Huawei",
+          "source": "reports/SDM/SDM-New-RTSP-Huawei.m3u"
+        },
+        {
+          "name": "金鹰卡通-标清",
+          "url": "rtsp://223.99.188.13/PLTV/88888888/224/3221225802/10000100000000060000000001373478_0.smil",
+          "platform": "Huawei",
+          "source": "reports/SDM/SDM-New-RTSP-Huawei.m3u"
+        },
+        {
+          "name": "龙口综合",
+          "url": "rtsp://223.99.189.54:1556/11111111/CHANNEL00001005",
+          "platform": "ZTE",
+          "source": "reports/SDM/SDM-New-RTSP-ZTE.m3u"
+        }
+      ]
+    }
+  }
+}
