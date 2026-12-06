@@ -3,6 +3,13 @@ name: Generate M3U Files
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-city-playlists-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -14,34 +21,32 @@ jobs:
         with:
           python-version: '3.x'
 
-      - name: Test SDT generator
-        run: python -m unittest scripts.test_generate_sdt_telecom
+      - name: Record all nine root masters
+        run: |
+          sha256sum SDU-Unicast.m3u SDT-Unicast.m3u SDM-Unicast.m3u \
+            SDM-Unicast-Rtsp.m3u SDU-Multicast.m3u SDT-Unicast-Rtsp.m3u \
+            SDT-Multicast.m3u SDM-Multicast-Huawei.m3u SDM-Multicast-ZTE.m3u \
+            > "$RUNNER_TEMP/iptv-root-masters.sha256"
 
-      - name: Merge verified SDM unicast additions
-        run: python scripts/merge_sdm_unicast_additions.py
+      - name: Test root-master city distribution
+        run: python -m unittest scripts.test_distribute_city_playlists scripts.test_generate_workflow -v
 
-      - name: Generate SDM-Unicast files
-        run: python scripts/generate_sdm_unicast.py
+      - name: Distribute SDM and SDT root masters to cities
+        run: python scripts/distribute_city_playlists.py
 
-      - name: Generate SDM multicast platforms and source comparison
-        run: python scripts/generate_sdm_multicast.py
-
-      - name: Validate SDM multicast source mappings
-        run: python -m unittest scripts.test_generate_sdm_multicast
-
-      - name: Generate SDT playlists (Unicast, RTSP and Multicast)
-        run: python scripts/generate_sdt_unicast.py
-
-      - name: Validate maintained SDT naming and ordering
-        run: python -m unittest scripts.test_align_sdt_with_mobile
-
-      - name: Generate SDU-Multicast files
+      - name: Generate SDU city multicast from its root master
         run: python scripts/generate_sdu_multicast.py
 
-      - name: Commit and push changes
+      - name: Verify all root masters remain byte-for-byte unchanged
+        run: sha256sum --check "$RUNNER_TEMP/iptv-root-masters.sha256"
+
+      - name: Commit and push city playlists only
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add -A
-          git diff --staged --quiet || git commit -m "Update generated M3U files"
-          git push
+          git add -- SDM-Unicast SDM-Unicast-Rtsp SDM-Multicast-Huawei SDM-Multicast-ZTE \
+            SDT-Unicast SDT-Unicast-Rtsp SDT-Multicast SDU-Multicast
+          if ! git diff --staged --quiet; then
+            git commit -m "Update city playlists from root masters"
+            git push
+          fi
