@@ -15,6 +15,69 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "external" / "SDM-Source"
 
 
+def playback_key(row):
+    """Keep playback data strict while allowing maintained channel labels/logos."""
+    attrs = tuple(sorted((key, value) for key, value in row["attrs"].items()
+                         if key not in {"tvg-name", "tvg-logo"}))
+    return row["extinf"].split(None, 1)[0], attrs, row["url"]
+
+
+def assert_unicast_preserved(case, baseline, current, additions):
+    baseline_keys = list(map(playback_key, baseline))
+    original = Counter(baseline_keys)
+    case.assertEqual(Counter(map(playback_key, current)),
+                     original + Counter(map(playback_key, additions)))
+    case.assertEqual([playback_key(row) for row in current
+                      if playback_key(row) in original], baseline_keys)
+
+
+class UnicastPreservationTests(unittest.TestCase):
+    @staticmethod
+    def entry(name, url):
+        attrs = {"tvg-name": name, "tvg-logo": "logo/" + name + ".png",
+                 "group-title": "其他频道", "catchup": "default",
+                 "catchup-source": url + "?startTime=${(b)10}&endTime=${(e)10}"}
+        return {"name": name, "url": url, "attrs": attrs,
+                "extinf": "#EXTINF:-1 " + " ".join(f'{key}="{value}"' for key, value in attrs.items()) + "," + name}
+
+    def test_channel_rename_and_logo_update_preserve_playback(self):
+        original = self.entry("影视解说", "http://stream/CHANNEL00002032")
+        renamed = self.entry("NBL", original["url"])
+        added = self.entry("新增频道", "http://stream/CHANNEL00000047")
+        assert_unicast_preserved(self, [original], [added, renamed], [added])
+
+    def test_playback_attribute_and_duration_changes_are_rejected(self):
+        original = self.entry("频道A", "http://stream/CHANNEL00000001")
+        for field in ("group-title", "catchup", "catchup-source", "catchup-days", "tvg-id"):
+            with self.subTest(field=field):
+                changed = copy.deepcopy(original)
+                changed["attrs"][field] = "changed"
+                with self.assertRaises(AssertionError):
+                    assert_unicast_preserved(self, [original], [changed], [])
+        for field in ("url", "extinf"):
+            with self.subTest(field=field):
+                changed = copy.deepcopy(original)
+                changed[field] = ("http://other/CHANNEL00000001" if field == "url"
+                                  else changed[field].replace("#EXTINF:-1", "#EXTINF:60", 1))
+                with self.assertRaises(AssertionError):
+                    assert_unicast_preserved(self, [original], [changed], [])
+
+    def test_removal_and_unexpected_duplicates_are_rejected(self):
+        first = self.entry("频道A", "http://stream/CHANNEL00000001")
+        second = self.entry("频道B", "http://stream/CHANNEL00000002")
+        baseline = [first, first, second]
+        assert_unicast_preserved(self, baseline, baseline, [])
+        for changed in ([first, second], [first, first, second, second]):
+            with self.subTest(entries=len(changed)), self.assertRaises(AssertionError):
+                assert_unicast_preserved(self, baseline, changed, [])
+
+    def test_existing_entry_order_is_preserved(self):
+        first = self.entry("频道A", "http://stream/CHANNEL00000001")
+        second = self.entry("频道B", "http://stream/CHANNEL00000002")
+        with self.assertRaises(AssertionError):
+            assert_unicast_preserved(self, [first, second], [second, first], [])
+
+
 class IdentityTests(unittest.TestCase):
     def test_quality_variants_remain_distinct(self):
         self.assertEqual(generator.normalize("CCTV-16超高清"), "CCTV16-4K")
@@ -191,10 +254,7 @@ class SnapshotOutputTests(unittest.TestCase):
             baseline = generator.parse(SOURCE / ("baseline-" + filename))
             current = generator.parse(ROOT / filename)
             additions = merger.planned_additions(ROOT, mode)
-            pair = lambda row: (row["extinf"], row["url"])
-            baseline_pairs = Counter(map(pair, baseline))
-            self.assertEqual(Counter(map(pair, current)), baseline_pairs + Counter(map(pair, additions)))
-            self.assertEqual([pair(row) for row in current if pair(row) in baseline_pairs], list(map(pair, baseline)))
+            assert_unicast_preserved(self, baseline, current, additions)
             self.assertEqual({row["name"] for row in additions if not row["name"].endswith("-标清")}, expected_channels[mode])
             self.assertEqual([row["name"] for row in additions if row["name"].endswith("-标清")], ["金鹰卡通-标清"])
             for row in additions:
