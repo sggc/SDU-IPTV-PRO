@@ -61,9 +61,9 @@ rtsp://150.138.8.132:554/PLTV/88888888/224/3221226137/10000100000000060000000003
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226276/10000100000000060000000003357334_0.smil
 #EXTINF:-1 tvg-name="山东综艺" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东综艺.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="山东频道",山东综艺
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226235/10000100000000060000000003385298_0.smil
-#EXTINF:-1 tvg-name="山东购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东居家购物裁切.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",山东购物
+#EXTINF:-1 tvg-name="山东购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东居家购物裁切.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="山东频道",山东购物
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226091/10000100000000060000000002859311_0.smil
-#EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东教育.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",山东教育卫视
+#EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东教育.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="山东频道",山东教育卫视
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226219/10000100000000060000000003301182_0.smil
 #EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东卫视4K.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="卫视频道",山东卫视4K
 rtsp://150.138.8.132/PLTV/88888888/224/3221227442/527218192.smil
@@ -165,7 +165,7 @@ rtsp://150.138.8.132:554/PLTV/88888888/224/3221227062/406220482.smil
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227270/443310048.smil
 #EXTINF:-1 tvg-name="动漫秀场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/动漫秀场.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="特色频道",动漫秀场
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227297/443309884.smil
-#EXTINF:-1 tvg-name="都市剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/济南都市.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="县级频道",都市剧场
+#EXTINF:-1 tvg-name="都市剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/都市剧场.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="特色频道",都市剧场
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227147/443330119.smil
 #EXTINF:-1 tvg-name="法治天地" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/法治天地.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="特色频道",法治天地
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227152/443310024.smil
@@ -173,7 +173,7 @@ rtsp://150.138.8.132:554/PLTV/88888888/224/3221227152/443310024.smil
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227062/406220482.smil
 #EXTINF:-1 tvg-name="环球旅游" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/环球旅游.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="特色频道",环球旅游
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227062/406220482.smil
-#EXTINF:-1 tvg-name="纪实科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/北京纪实科教.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",纪实科教
+#EXTINF:-1 tvg-name="纪实科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/北京纪实科教.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="特色频道",纪实科教
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227062/406220482.smil
 #EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/嘉佳卡通.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="特色频道",嘉佳卡通
 rtsp://150.138.8.132/PLTV/88888888/224/3221226740/395256412.smil
@@ -191,7 +191,7 @@ rtsp://150.138.8.132:554/PLTV/88888888/224/3221227156/443330036.smil
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227139/443310012.smil
 #EXTINF:-1 tvg-name="梨园" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/梨园.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="特色频道",梨园
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227062/406220482.smil
-#EXTINF:-1 tvg-name="汽摩" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/汽摩.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",汽摩
+#EXTINF:-1 tvg-name="汽摩" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/汽摩.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="特色频道",汽摩
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227346/479155502.smil
 #EXTINF:-1 tvg-name="求索纪录" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/求索纪录.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="特色频道",求索纪录
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227062/406220482.smil
@@ -211,6 +211,8 @@ rtsp://150.138.8.132:554/PLTV/88888888/224/3221227062/406220482.smil
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227143/443310036.smil
 #EXTINF:-1 tvg-name="中国交通" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/中国交通.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="特色频道",中国交通
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226801/392270229.smil
+#EXTINF:-1 tvg-name="财富天下" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/财富天下.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="特色频道",财富天下
+rtsp://150.138.8.132:554/PLTV/88888888/224/3221226206/10000100000000060000000002936465_0.smil
 #EXTINF:-1 tvg-name="CETV-1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/中国教育1.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",CETV-1
 rtsp://150.138.8.132/PLTV/88888888/224/3221226744/395256464.smil
 #EXTINF:-1 tvg-name="CETV-2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/中国教育2.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",CETV-2
@@ -219,10 +221,8 @@ rtsp://150.138.8.132/PLTV/88888888/224/3221226834/395256487.smil
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227187/456916096.smil
 #EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/四海钓鱼.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",四海钓鱼
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227449/527408516.smil
-#EXTINF:-1 tvg-name="EETV-好享购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/好享购物.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",EETV-好享购物
+#EXTINF:-1 tvg-name="好享购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/购物/好享购物.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",好享购物
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227276/505952660.smil
-#EXTINF:-1 tvg-name="财富天下" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/财富天下.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",财富天下
-rtsp://150.138.8.132:554/PLTV/88888888/224/3221226206/10000100000000060000000002936465_0.smil
 #EXTINF:-1 tvg-name="CGTN" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CGTN.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",CGTN
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226976/409209237.smil
 #EXTINF:-1 tvg-name="CGTN俄语" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CGTN俄语.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="其他频道",CGTN俄语
@@ -257,7 +257,7 @@ rtsp://150.138.8.132:554/PLTV/88888888/224/3221226041/10000100000000060000000002
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226039/10000100000000060000000002709011_0.smil
 #EXTINF:-1 tvg-name="济南教育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/济南教育.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="市级频道",济南教育
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226115/10000100000000060000000002937890_0.smil
-#EXTINF:-1 tvg-name="济南鲁中" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/济南鲁中.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="县级频道",济南鲁中
+#EXTINF:-1 tvg-name="济南鲁中" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/济南鲁中.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="市级频道",济南鲁中
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226169/10000100000000060000000003107760_0.smil
 #EXTINF:-1 tvg-name="青岛QTV-1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/QTV1.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="山东频道",青岛QTV-1
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226031/10000100000000060000000002709015_0.smil
@@ -291,7 +291,7 @@ rtsp://150.138.8.132:554/PLTV/88888888/224/3221226610/10000100000000060000000003
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226099/10000100000000060000000002891699_0.smil
 #EXTINF:-1 tvg-name="济宁综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/济宁.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="市级频道",济宁综合
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226861/401199255.smil
-#EXTINF:-1 tvg-name="济宁公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/济宁.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="县级频道",济宁公共
+#EXTINF:-1 tvg-name="济宁公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/济宁.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="市级频道",济宁公共
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226854/401601871.smil
 #EXTINF:-1 tvg-name="济宁生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/济宁.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="市级频道",济宁生活
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226226/10000100000000060000000003021393_0.smil
@@ -301,7 +301,7 @@ rtsp://150.138.8.132:554/PLTV/88888888/224/3221227425/501805499.smil
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221227421/501805485.smil
 #EXTINF:-1 tvg-name="日照新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/日照.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="市级频道",日照新闻
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226076/10000100000000060000000002709048_0.smil
-#EXTINF:-1 tvg-name="日照科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/日照.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="县级频道",日照科教
+#EXTINF:-1 tvg-name="日照科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/日照.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="市级频道",日照科教
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226074/10000100000000060000000002709049_0.smil
 #EXTINF:-1 tvg-name="德州新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/德州.png" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="市级频道",德州新闻
 rtsp://150.138.8.132:554/PLTV/88888888/224/3221226084/10000100000000060000000002709044_0.smil
