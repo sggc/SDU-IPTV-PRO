@@ -61,9 +61,9 @@ http://192.168.10.1:5140/rtp/239.21.1.140:5002?fcc=150.138.8.132:8027
 http://192.168.10.1:5140/rtp/239.21.1.175:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="山东综艺" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东综艺.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL00000338/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="山东频道",山东综艺
 http://192.168.10.1:5140/rtp/239.21.1.177:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-name="山东购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东居家购物裁切.png" catchup="default" catchup-source="http://150.138.8.132:80/00/SNM/CHANNEL00000700/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="其他频道",山东购物
+#EXTINF:-1 tvg-name="山东购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东居家购物裁切.png" catchup="default" catchup-source="http://150.138.8.132:80/00/SNM/CHANNEL00000700/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="山东频道",山东购物
 http://192.168.10.1:5140/rtp/239.21.1.112:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东教育.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL00000331/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="其他频道",山东教育卫视
+#EXTINF:-1 tvg-name="山东教育卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东教育.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL00000331/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="山东频道",山东教育卫视
 http://192.168.10.1:5140/rtp/239.21.1.169:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="山东海洋频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东海洋频道.png" catchup="default" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000662/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="山东频道",山东海洋频道
 http://192.168.10.1:5140/rtp/239.21.2.119:5002?fcc=150.138.8.132:8027
@@ -177,7 +177,7 @@ http://192.168.10.1:5140/rtp/239.21.2.127:5002?fcc=150.138.8.132:8027
 http://192.168.10.1:5140/rtp/239.21.2.108:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="动漫秀场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/动漫秀场.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL00002000/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="特色频道",动漫秀场
 http://192.168.10.1:5140/rtp/239.21.2.92:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-name="都市剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/济南都市.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL00002022/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="济南",都市剧场
+#EXTINF:-1 tvg-name="都市剧场" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/都市剧场.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL00002022/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="特色频道",都市剧场
 http://192.168.10.1:5140/rtp/239.21.2.90:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="法治天地" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/法治天地.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL00002010/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="特色频道",法治天地
 http://192.168.10.1:5140/rtp/239.21.2.105:5002?fcc=150.138.8.132:8027
@@ -185,7 +185,7 @@ http://192.168.10.1:5140/rtp/239.21.2.105:5002?fcc=150.138.8.132:8027
 http://192.168.10.1:5140/rtp/239.21.2.91:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="环球旅游" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/环球旅游.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL00000643/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="特色频道",环球旅游
 http://192.168.10.1:5140/rtp/239.21.2.115:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-name="纪实科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/北京纪实科教.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL00000332/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="其他频道",纪实科教
+#EXTINF:-1 tvg-name="纪实科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/北京纪实科教.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL00000332/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="特色频道",纪实科教
 http://192.168.10.1:5140/rtp/239.21.1.172:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/嘉佳卡通.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL00000074/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="特色频道",嘉佳卡通
 http://192.168.10.1:5140/rtp/239.21.2.5:5002?fcc=150.138.8.132:8027
@@ -203,7 +203,7 @@ http://192.168.10.1:5140/rtp/239.21.2.97:5002?fcc=150.138.8.132:8027
 http://192.168.10.1:5140/rtp/239.21.2.104:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="梨园" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/梨园.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL00000656/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="特色频道",梨园
 http://192.168.10.1:5140/rtp/239.21.2.101:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-name="汽摩" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/汽摩.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL10000711/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="其他频道",汽摩
+#EXTINF:-1 tvg-name="汽摩" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/汽摩.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL10000711/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="特色频道",汽摩
 http://192.168.10.1:5140/rtp/239.21.2.142:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="求索纪录" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/求索纪录.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL10000667/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="特色频道",求索纪录
 http://192.168.10.1:5140/rtp/239.21.2.159:5002?fcc=150.138.8.132:8027
@@ -223,6 +223,8 @@ http://192.168.10.1:5140/rtp/239.21.2.94:5002?fcc=150.138.8.132:8027
 http://192.168.10.1:5140/rtp/239.21.2.107:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="中国交通" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/中国交通.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL10000073/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="特色频道",中国交通
 http://192.168.10.1:5140/rtp/239.21.1.115:5002?fcc=150.138.8.132:8027
+#EXTINF:-1 tvg-name="财富天下" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/财富天下.png" catchup="default" catchup-source="http://150.138.8.132:80/00/SNM/CHANNEL00000607/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="特色频道",财富天下
+http://192.168.10.1:5140/rtp/239.21.1.127:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="CETV-1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/中国教育1.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL00000076/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="其他频道",CETV-1
 http://192.168.10.1:5140/rtp/239.21.2.7:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="CETV-2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/中国教育2.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL00000077/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="其他频道",CETV-2
@@ -239,8 +241,6 @@ http://192.168.50.18:20231/rtp/239.21.1.51:5002?fcc=150.138.8.132:8027
 http://192.168.50.18:20231/rtp/239.21.2.157:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="好享购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/购物/好享购物.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL10000671/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="其他频道",好享购物
 http://192.168.10.1:5140/rtp/239.21.2.160:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-name="财富天下" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/财富天下.png" catchup="default" catchup-source="http://150.138.8.132:80/00/SNM/CHANNEL00000607/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="其他频道",财富天下
-http://192.168.10.1:5140/rtp/239.21.1.127:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="CGTN" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CGTN.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL00000352/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="其他频道",CGTN
 http://192.168.10.1:5140/rtp/239.21.2.30:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="CGTN俄语" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CGTN俄语.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL00000357/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="其他频道",CGTN俄语
@@ -275,7 +275,7 @@ http://192.168.10.1:5140/rtp/239.21.1.64:5002?fcc=150.138.8.132:8027
 http://192.168.10.1:5140/rtp/239.21.1.65:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="济南教育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/济南教育.png" catchup="default" catchup-source="http://150.138.8.132:80/00/SNM/CHANNEL00000069/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="市级频道",济南教育
 http://192.168.10.1:5140/rtp/239.21.1.133:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-name="济南鲁中" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/济南鲁中.png" catchup="default" catchup-source="http://150.138.8.132:80/00/SNM/CHANNEL00000244/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="济南",济南鲁中
+#EXTINF:-1 tvg-name="济南鲁中" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/济南鲁中.png" catchup="default" catchup-source="http://150.138.8.132:80/00/SNM/CHANNEL00000244/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="市级频道",济南鲁中
 http://192.168.10.1:5140/rtp/239.21.1.149:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="青岛QTV-1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/QTV1.png" catchup="default" catchup-source="http://150.138.8.132:80/00/SNM/CHANNEL00000500/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="市级频道",青岛QTV-1
 http://192.168.10.1:5140/rtp/239.21.1.69:5002?fcc=150.138.8.132:8027
@@ -309,7 +309,7 @@ http://192.168.10.1:5140/rtp/239.21.1.204:5002?fcc=150.138.8.132:8027
 http://192.168.10.1:5140/rtp/239.21.1.117:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="济宁综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/济宁.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL00000240/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="市级频道",济宁综合
 http://192.168.10.1:5140/rtp/239.21.2.19:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-name="济宁公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/济宁.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL00000241/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="济宁",济宁公共
+#EXTINF:-1 tvg-name="济宁公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/济宁.png" catchup="default" catchup-source="http://150.138.8.132/00/SNM/CHANNEL00000241/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="市级频道",济宁公共
 http://192.168.10.1:5140/rtp/239.21.2.20:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="济宁生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/济宁.png" catchup="default" catchup-source="http://150.138.8.132:80/00/SNM/CHANNEL00000239/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="市级频道",济宁生活
 http://192.168.10.1:5140/rtp/239.21.1.139:5002?fcc=150.138.8.132:8027
@@ -319,7 +319,7 @@ http://192.168.10.1:5140/rtp/239.21.2.155:5002?fcc=150.138.8.132:8027
 http://192.168.10.1:5140/rtp/239.21.2.156:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="日照新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/日照.png" catchup="default" catchup-source="http://150.138.8.132:80/00/SNM/CHANNEL00000262/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="市级频道",日照新闻
 http://192.168.10.1:5140/rtp/239.21.1.79:5002?fcc=150.138.8.132:8027
-#EXTINF:-1 tvg-name="日照科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/日照.png" catchup="default" catchup-source="http://150.138.8.132:80/00/SNM/CHANNEL00000263/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="日照",日照科教
+#EXTINF:-1 tvg-name="日照科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/日照.png" catchup="default" catchup-source="http://150.138.8.132:80/00/SNM/CHANNEL00000263/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="市级频道",日照科教
 http://192.168.10.1:5140/rtp/239.21.1.80:5002?fcc=150.138.8.132:8027
 #EXTINF:-1 tvg-name="德州新闻" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/德州.png" catchup="default" catchup-source="http://150.138.8.132:80/00/SNM/CHANNEL00000206/index.m3u8?startTime=${(b)10}&endTime=${(e)10}" catchup-days="7" tvg-shift="0" group-title="市级频道",德州新闻
 http://192.168.10.1:5140/rtp/239.21.1.75:5002?fcc=150.138.8.132:8027
