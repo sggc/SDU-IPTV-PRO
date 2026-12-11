@@ -185,14 +185,8 @@ http://222.85.69.6/PLTV/88888888/224/3221227063/index.m3u8?icpid=88888888&servic
 http://222.85.69.6/PLTV/88888888/224/3221227060/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-name="郑州教育台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/河南/郑州教育.png" group-title="河南频道",郑州教育台
 http://222.85.69.6/PLTV/88888888/224/3221227315/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-name="导视" group-title="数字频道",导视
-http://222.85.69.6/PLTV/88888888/224/3221227087/index.m3u8
-#EXTINF:-1 tvg-name="移动电视" group-title="数字频道",移动电视
-http://222.85.69.6/PLTV/88888888/224/3221227216/index.m3u8
 #EXTINF:-1 tvg-name="移动戏曲" group-title="数字频道",移动戏曲
 http://222.85.69.6/PLTV/88888888/224/3221226990/index.m3u8
-#EXTINF:-1 tvg-name="调解剧场" group-title="数字频道",调解剧场
-http://222.85.69.6/PLTV/88888888/224/3221226998/index.m3u8
 #EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/金鹰纪实.png" group-title="数字频道",金鹰纪实
 http://222.85.69.6/PLTV/88888888/224/3221227154/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-name="多彩文体4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/多彩文体4K.png" group-title="数字频道",多彩文体4K
