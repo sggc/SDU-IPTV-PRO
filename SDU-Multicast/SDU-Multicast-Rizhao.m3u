@@ -83,6 +83,16 @@ http://192.168.10.1:5140/rtp/239.253.224.200:8000
 http://192.168.10.1:5140/rtp/239.253.224.61:8000
 #EXTINF:-1 tvg-name="广东卫视4K" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/广东卫视4K.png" catchup="default" catchup-source="rtsp://112.245.125.42:1554/iptv/Tvod/iptv/001/001/ch25062414535257116401.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",广东卫视4K
 http://192.168.10.1:5140/rtp/239.253.224.108:8000
+#EXTINF:-1 tvg-name="重庆卫视4K" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/重庆卫视4K.png",重庆卫视4K
+http://192.168.10.1:5140/rtp/239.253.224.178:8000
+#EXTINF:-1 tvg-name="贵州卫视4K" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/贵州卫视4K.png",贵州卫视4K
+http://192.168.10.1:5140/rtp/239.253.224.157:8000
+#EXTINF:-1 tvg-name="辽宁卫视4K" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/辽宁卫视4K.png",辽宁卫视4K
+http://192.168.10.1:5140/rtp/239.253.224.75:8000
+#EXTINF:-1 tvg-name="天津卫视4K" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/天津卫视4K.png",天津卫视4K
+http://192.168.10.1:5140/rtp/239.253.224.51:8000
+#EXTINF:-1 tvg-name="江西卫视4K" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/江西卫视4K.png",江西卫视4K
+http://192.168.10.1:5140/rtp/239.253.224.181:8000
 #EXTINF:-1 tvg-name="北京卫视" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/北京卫视.png" catchup="default" catchup-source="rtsp://112.245.125.38:1554/iptv/Tvod/iptv/001/001/ch12051116365437815794.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",北京卫视
 http://192.168.10.1:5140/rtp/239.253.224.85:8000
 #EXTINF:-1 tvg-name="浙江卫视" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/浙江卫视.png" catchup="default" catchup-source="rtsp://112.245.125.42:1554/iptv/Tvod/iptv/001/001/ch15050917541521964962.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",浙江卫视
