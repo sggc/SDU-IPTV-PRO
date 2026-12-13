@@ -34,9 +34,6 @@ jobs:
       - name: Distribute SDM and SDT root masters to cities
         run: python scripts/distribute_city_playlists.py
 
-      - name: Generate SDU city multicast from its root master
-        run: python scripts/generate_sdu_multicast.py
-
       - name: Verify all root masters remain byte-for-byte unchanged
         run: sha256sum --check "$RUNNER_TEMP/iptv-root-masters.sha256"
 
@@ -45,7 +42,7 @@ jobs:
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add -- SDM-Unicast SDM-Unicast-Rtsp SDM-Multicast-Huawei SDM-Multicast-ZTE \
-            SDT-Unicast SDT-Unicast-Rtsp SDT-Multicast SDU-Multicast
+            SDT-Unicast SDT-Unicast-Rtsp SDT-Multicast
           if ! git diff --staged --quiet; then
             git commit -m "Update city playlists from root masters"
             git push

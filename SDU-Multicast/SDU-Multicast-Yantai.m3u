@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-name="CCTV1" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV1.png" catchup="default" catchup-source="rtsp://112.245.125.39:1554/iptv/Tvod/iptv/001/001/ch12122514263996485740.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CCTV1
 http://192.168.10.1:5140/rtp/239.253.248.77:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CCTV2" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV2.png" catchup="default" catchup-source="rtsp://112.245.125.42:1554/iptv/Tvod/iptv/001/001/ch15111015505054435886.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CCTV2
-http://192.168.10.1:5140/rtp/239.253.248.232:8000?fcc=124.132.240.66:15970
+http://192.168.10.1:5140/rtp/239.253.248.234:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CCTV3" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV3.png" catchup="default" catchup-source="rtsp://112.245.125.47:1554/iptv/Tvod/iptv/001/001/ch21072816504132734115.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CCTV3
 http://192.168.10.1:5140/rtp/239.253.248.191:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CCTV4" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV4.png" catchup="default" catchup-source="rtsp://112.245.125.39:1554/iptv/Tvod/iptv/001/001/ch17121814361050007455.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CCTV4
@@ -14,25 +14,25 @@ http://192.168.10.1:5140/rtp/239.253.248.80:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CCTV6" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV6.png" catchup="default" catchup-source="rtsp://112.245.125.38:1554/iptv/Tvod/iptv/001/001/ch21072816530254611367.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CCTV6
 http://192.168.10.1:5140/rtp/239.253.248.193:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CCTV7" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV7.png" catchup="default" catchup-source="rtsp://112.245.125.38:1554/iptv/Tvod/iptv/001/001/ch15111015535263088598.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CCTV7
-http://192.168.10.1:5140/rtp/239.253.248.233:8000?fcc=124.132.240.66:15970
+http://192.168.10.1:5140/rtp/239.253.248.235:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CCTV8" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV8.png" catchup="default" catchup-source="rtsp://112.245.125.39:1554/iptv/Tvod/iptv/001/001/ch21072816531463294165.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CCTV8
 http://192.168.10.1:5140/rtp/239.253.248.194:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CCTV9" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV9.png" catchup="default" catchup-source="rtsp://112.245.125.48:1554/iptv/Tvod/iptv/001/001/ch15050917541424212319.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CCTV9
 http://192.168.10.1:5140/rtp/239.253.248.79:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CCTV10" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV10.png" catchup="default" catchup-source="rtsp://112.245.125.47:1554/iptv/Tvod/iptv/001/001/ch15111015554384702984.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CCTV10
-http://192.168.10.1:5140/rtp/239.253.248.234:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="CCTV11" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV11.png" catchup="default" catchup-source="rtsp://112.245.125.48:1554/iptv/Tvod/iptv/001/001/ch11122400354496191158.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CCTV11
-http://192.168.10.1:5140/rtp/239.253.248.169:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="CCTV12" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV12.png" catchup="default" catchup-source="rtsp://112.245.125.42:1554/iptv/Tvod/iptv/001/001/ch15111015571407754299.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CCTV12
-http://192.168.10.1:5140/rtp/239.253.248.235:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="CCTV13" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV13.png" catchup="default" catchup-source="rtsp://112.245.125.41:1554/iptv/Tvod/iptv/001/001/ch15050914361303395989.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CCTV13
-http://192.168.10.1:5140/rtp/239.253.248.175:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="CCTV14" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV14.png" catchup="default" catchup-source="rtsp://112.245.125.48:1554/iptv/Tvod/iptv/001/001/ch15111016003483433803.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CCTV14
 http://192.168.10.1:5140/rtp/239.253.248.236:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="CCTV11" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV11.png" catchup="default" catchup-source="rtsp://112.245.125.48:1554/iptv/Tvod/iptv/001/001/ch11122400354496191158.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CCTV11
+http://192.168.10.1:5140/rtp/239.253.248.12:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="CCTV12" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV12.png" catchup="default" catchup-source="rtsp://112.245.125.42:1554/iptv/Tvod/iptv/001/001/ch15111015571407754299.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CCTV12
+http://192.168.10.1:5140/rtp/239.253.248.237:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="CCTV13" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV13.png" catchup="default" catchup-source="rtsp://112.245.125.41:1554/iptv/Tvod/iptv/001/001/ch15050914361303395989.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CCTV13
+http://192.168.10.1:5140/rtp/239.253.248.14:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="CCTV14" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV14.png" catchup="default" catchup-source="rtsp://112.245.125.48:1554/iptv/Tvod/iptv/001/001/ch15111016003483433803.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CCTV14
+http://192.168.10.1:5140/rtp/239.253.248.238:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CCTV15" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV15.png" catchup="default" catchup-source="rtsp://112.245.125.39:1554/iptv/Tvod/iptv/001/001/ch11122400365842237336.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CCTV15
-http://192.168.10.1:5140/rtp/239.253.248.170:8000?fcc=124.132.240.66:15970
+http://192.168.10.1:5140/rtp/239.253.248.16:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CCTV16" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV16.png",CCTV16
-http://192.168.10.1:5140/rtp/239.253.248.143:8000?fcc=124.132.240.66:15970
+http://192.168.10.1:5140/rtp/239.253.248.149:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CCTV16-4K" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV16.png",CCTV16-4K
 http://192.168.10.1:5140/rtp/239.253.248.155:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CCTV17" group-title="央视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV17.png" catchup="default" catchup-source="rtsp://112.245.125.41:1554/iptv/Tvod/iptv/001/001/ch19073116233495000222.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CCTV17
@@ -46,13 +46,13 @@ http://192.168.10.1:5140/rtp/239.253.248.187:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="山东卫视" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东卫视.png" catchup="default" catchup-source="rtsp://112.245.125.41:1554/iptv/Tvod/iptv/001/001/ch15050916441119736372.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",山东卫视
 http://192.168.10.1:5140/rtp/239.253.248.78:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="山东齐鲁" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东齐鲁.png" catchup="default" catchup-source="rtsp://112.245.125.39:1554/iptv/Tvod/iptv/001/001/ch10120117223157422538.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",山东齐鲁
-http://192.168.10.1:5140/rtp/239.253.248.114:8000?fcc=124.132.240.66:15970
+http://192.168.10.1:5140/rtp/239.253.248.18:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="山东文旅" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东文旅.png" catchup="default" catchup-source="rtsp://112.245.125.41:1554/iptv/Tvod/iptv/001/001/ch10120117133527564831.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",山东文旅
-http://192.168.10.1:5140/rtp/239.253.248.160:8000?fcc=124.132.240.66:15970
+http://192.168.10.1:5140/rtp/239.253.248.19:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="山东生活" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东生活.png" catchup="default" catchup-source="rtsp://112.245.125.48:1554/iptv/Tvod/iptv/001/001/ch10120117100570561699.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",山东生活
-http://192.168.10.1:5140/rtp/239.253.248.151:8000?fcc=124.132.240.66:15970
+http://192.168.10.1:5140/rtp/239.253.248.20:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="山东综艺" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东综艺.png" catchup="default" catchup-source="rtsp://112.245.125.39:1554/iptv/Tvod/iptv/001/001/ch11012815051671532768.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",山东综艺
-http://192.168.10.1:5140/rtp/239.253.248.159:8000?fcc=124.132.240.66:15970
+http://192.168.10.1:5140/rtp/239.253.248.21:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="山东体育" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东体育.png" catchup="default" catchup-source="rtsp://112.245.125.41:1554/iptv/Tvod/iptv/001/001/ch10111720502861127519.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",山东体育
 http://192.168.10.1:5140/rtp/239.253.248.22:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="山东新闻" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东新闻.png" catchup="default" catchup-source="rtsp://112.245.125.38:1554/iptv/Tvod/iptv/001/001/ch10120117023986249401.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",山东新闻
@@ -112,29 +112,29 @@ http://192.168.10.1:5140/rtp/239.253.248.93:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="贵州卫视" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/贵州卫视.png" catchup="default" catchup-source="rtsp://112.245.125.48:1554/iptv/Tvod/iptv/001/001/ch17121814402415050847.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",贵州卫视
 http://192.168.10.1:5140/rtp/239.253.248.113:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="河南卫视" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/河南卫视.png" catchup="default" catchup-source="rtsp://112.245.125.48:1554/iptv/Tvod/iptv/001/001/ch10120118312827983078.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",河南卫视
-http://192.168.10.1:5140/rtp/239.253.248.190:8000?fcc=124.132.240.66:15970
+http://192.168.10.1:5140/rtp/239.253.248.44:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="河北卫视" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/河北卫视.png" catchup="default" catchup-source="rtsp://112.245.125.42:1554/iptv/Tvod/iptv/001/001/ch17121814385494126166.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",河北卫视
 http://192.168.10.1:5140/rtp/239.253.248.112:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="重庆卫视" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/重庆卫视.png" catchup="default" catchup-source="rtsp://112.245.125.38:1554/iptv/Tvod/iptv/001/001/ch10120118293449046768.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",重庆卫视
 http://192.168.10.1:5140/rtp/239.253.248.38:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="海南卫视" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/海南卫视.png" catchup="default" catchup-source="rtsp://112.245.125.39:1554/iptv/Tvod/iptv/001/001/ch10120116181598810422.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",海南卫视
-http://192.168.10.1:5140/rtp/239.253.248.179:8000?fcc=124.132.240.66:15970
+http://192.168.10.1:5140/rtp/239.253.248.35:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="四川卫视" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/四川卫视.png" catchup="default" catchup-source="rtsp://112.245.125.48:1554/iptv/Tvod/iptv/001/001/ch11122400393964414144.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",四川卫视
-http://192.168.10.1:5140/rtp/239.253.248.180:8000?fcc=124.132.240.66:15970
+http://192.168.10.1:5140/rtp/239.253.248.50:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="江西卫视" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/江西卫视.png" catchup="default" catchup-source="rtsp://112.245.125.39:1554/iptv/Tvod/iptv/001/001/ch10120118345500084693.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",江西卫视
 http://192.168.10.1:5140/rtp/239.253.248.47:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="广西卫视" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/广西卫视.png" catchup="default" catchup-source="rtsp://112.245.125.39:1554/iptv/Tvod/iptv/001/001/ch10120114524702485505.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",广西卫视
-http://192.168.10.1:5140/rtp/239.253.248.197:8000?fcc=124.132.240.66:15970
+http://192.168.10.1:5140/rtp/239.253.248.40:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="吉林卫视" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/吉林卫视.png" catchup="default" catchup-source="rtsp://112.245.125.48:1554/iptv/Tvod/iptv/001/001/ch10120116035123677506.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",吉林卫视
-http://192.168.10.1:5140/rtp/239.253.248.173:8000?fcc=124.132.240.66:15970
+http://192.168.10.1:5140/rtp/239.253.248.46:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="云南卫视" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/云南卫视.png" catchup="default" catchup-source="rtsp://112.245.125.42:1554/iptv/Tvod/iptv/001/001/ch10120116144658191615.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",云南卫视
-http://192.168.10.1:5140/rtp/239.253.248.196:8000?fcc=124.132.240.66:15970
+http://192.168.10.1:5140/rtp/239.253.248.42:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="新疆卫视" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/新疆卫视.png" catchup="default" catchup-source="rtsp://112.245.125.47:1554/iptv/Tvod/iptv/001/001/ch10120118204473437661.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",新疆卫视
 http://192.168.10.1:5140/rtp/239.253.248.60:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/甘肃卫视.png" catchup="default" catchup-source="rtsp://112.245.125.41:1554/iptv/Tvod/iptv/001/001/ch21092610332476918454.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",甘肃卫视
 http://192.168.10.1:5140/rtp/239.253.248.74:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="青海卫视" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/青海卫视.png" catchup="default" catchup-source="rtsp://112.245.125.39:1554/iptv/Tvod/iptv/001/001/ch10120118273518671654.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",青海卫视
-http://192.168.10.1:5140/rtp/239.253.248.195:8000?fcc=124.132.240.66:15970
+http://192.168.10.1:5140/rtp/239.253.248.54:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="西藏卫视" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/西藏卫视.png" catchup="default" catchup-source="rtsp://112.245.125.47:1554/iptv/Tvod/iptv/001/001/ch10120116213780720306.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",西藏卫视
 http://192.168.10.1:5140/rtp/239.253.248.56:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="兵团卫视" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/兵团卫视.png" catchup="default" catchup-source="rtsp://112.245.125.38:1554/iptv/Tvod/iptv/001/001/ch10120116250568011708.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",兵团卫视
@@ -172,7 +172,7 @@ http://192.168.10.1:5140/rtp/239.253.248.103:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="快乐垂钓" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/快乐垂钓.png",快乐垂钓
 http://192.168.10.1:5140/rtp/239.253.248.144:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/金鹰卡通.png" catchup="default" catchup-source="rtsp://112.245.125.42:1554/iptv/Tvod/iptv/001/001/ch11122400412227153064.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",金鹰卡通
-http://192.168.10.1:5140/rtp/239.253.248.117:8000?fcc=124.132.240.66:15970
+http://192.168.10.1:5140/rtp/239.253.248.62:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="梨园" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/梨园.png",梨园
 http://192.168.10.1:5140/rtp/239.253.248.139:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="武术世界" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/武术世界.png",武术世界
@@ -189,10 +189,6 @@ http://192.168.10.1:5140/rtp/239.253.248.116:8000?fcc=124.132.240.66:15970
 http://192.168.10.1:5140/rtp/239.253.248.118:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="汽摩" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/汽摩.png" catchup="default" catchup-source="rtsp://112.245.125.48:1554/iptv/Tvod/iptv/001/001/ch23112715323902470603.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",汽摩
 http://192.168.10.1:5140/rtp/239.253.248.161:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="生态环境" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/生态环境.png" catchup="default" catchup-source="rtsp://112.245.125.47:1554/iptv/Tvod/iptv/001/001/ch24111213061931833007.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",生态环境
-http://192.168.10.1:5140/rtp/239.253.248.119:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="中华特产" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/中华特产.png" catchup="default" catchup-source="rtsp://112.245.125.47:1554/iptv/Tvod/iptv/001/001/ch22122209144768479365.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",中华特产
-http://192.168.10.1:5140/rtp/239.253.248.76:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="中国交通" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/中国交通.png" catchup="default" catchup-source="rtsp://112.245.125.41:1554/iptv/Tvod/iptv/001/001/ch20110221445820405906.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",中国交通
 http://192.168.10.1:5140/rtp/239.253.248.177:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="动漫秀场" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/动漫秀场.png",动漫秀场
@@ -216,7 +212,7 @@ http://192.168.10.1:5140/rtp/239.253.248.142:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="求索纪录" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/求索纪录.png",求索纪录
 http://192.168.10.1:5140/rtp/239.253.248.231:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CGTN" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CGTN.png" catchup="default" catchup-source="rtsp://112.245.125.48:1554/iptv/Tvod/iptv/001/001/ch15050914501799552135.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CGTN
-http://192.168.10.1:5140/rtp/239.253.248.189:8000?fcc=124.132.240.66:15970
+http://192.168.10.1:5140/rtp/239.253.248.17:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CGTN纪录" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CGTN纪录.png" catchup="default" catchup-source="rtsp://112.245.125.47:1554/iptv/Tvod/iptv/001/001/ch21062215405197977873.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CGTN纪录
 http://192.168.10.1:5140/rtp/239.253.248.188:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CGTN西语" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CGTN西语.png" catchup="default" catchup-source="rtsp://112.245.125.38:1554/iptv/Tvod/iptv/001/001/ch21062215411249555526.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",CGTN西语
@@ -241,11 +237,9 @@ http://192.168.10.1:5140/rtp/239.253.248.162:8000?fcc=124.132.240.66:15970
 http://192.168.10.1:5140/rtp/239.253.248.163:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="老故事" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/老故事.png" catchup="default" catchup-source="rtsp://112.245.125.41:1554/iptv/Tvod/iptv/001/001/ch24012314302384136112.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",老故事
 http://192.168.10.1:5140/rtp/239.253.248.164:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="新动漫" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/新动漫.png",新动漫
-http://192.168.10.1:5140/rtp/239.253.248.157:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="环球旅游" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/环球旅游.png",环球旅游
 http://192.168.10.1:5140/rtp/239.253.248.71:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="重温经典影视" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/重温经典影视.png",重温经典影视
+#EXTINF:-1 tvg-name="NBL" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/重温经典影视.png",NBL
 http://192.168.10.1:5140/rtp/239.253.248.81:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="山东经济广播" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东经济广播.png" catchup="default" catchup-source="rtsp://112.245.125.42:1554/iptv/Tvod/iptv/001/001/ch24040915081276788638.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",山东经济广播
 http://192.168.10.1:5140/rtp/239.253.248.166:8000?fcc=124.132.240.66:15970
