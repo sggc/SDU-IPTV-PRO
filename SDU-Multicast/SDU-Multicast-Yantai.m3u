@@ -65,6 +65,34 @@ http://192.168.10.1:5140/rtp/239.253.248.25:8000?fcc=124.132.240.66:15970
 http://192.168.10.1:5140/rtp/239.253.248.59:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="山东海洋频道" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东海洋频道.png",山东海洋频道
 http://192.168.10.1:5140/rtp/239.253.248.67:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="烟台新闻" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/烟台.png",烟台新闻综合
+http://192.168.10.1:5140/rtp/239.253.248.254:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="烟台公共" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/烟台.png",烟台公共
+http://192.168.10.1:5140/rtp/239.253.248.252:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="烟台经济科技" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/烟台.png",烟台经济科技
+http://192.168.10.1:5140/rtp/239.253.248.249:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="烟台影视" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/烟台.png",烟台影视
+http://192.168.10.1:5140/rtp/239.253.248.250:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="长岛综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/烟台蓬莱长岛.png",长岛综合
+http://192.168.10.1:5140/rtp/239.253.248.245:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="蓬莱综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/烟台蓬莱.png",蓬莱综合
+http://192.168.10.1:5140/rtp/239.253.248.246:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="龙口综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/烟台龙口.png",龙口综合
+http://192.168.10.1:5140/rtp/239.253.248.242:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="招远综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/烟台招远.png",招远综合
+http://192.168.10.1:5140/rtp/239.253.248.241:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="莱州综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/烟台莱州.png",莱州综合
+http://192.168.10.1:5140/rtp/239.253.248.251:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="栖霞综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/烟台栖霞.png",栖霞综合
+http://192.168.10.1:5140/rtp/239.253.248.248:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="海阳综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/烟台海阳.png",海阳综合
+http://192.168.10.1:5140/rtp/239.253.248.244:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="海阳综艺" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/烟台海阳.png",海阳综艺
+http://192.168.10.1:5140/rtp/239.253.248.243:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="牟平综合" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/烟台牟平.png",牟平综合
+http://192.168.10.1:5140/rtp/239.253.248.253:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="牟平生活" group-title="山东频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东/烟台牟平.png",牟平生活
+http://192.168.10.1:5140/rtp/239.253.248.247:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="山东卫视4K" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东卫视4K.png" catchup="default" catchup-source="rtsp://112.245.125.45:1554/iptv/Tvod/iptv/001/001/ch25081411425529721444.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",山东卫视4K
 http://192.168.10.1:5140/rtp/239.253.248.172:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="江苏卫视4K" group-title="卫视频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/江苏卫视4K.png" catchup="default" catchup-source="rtsp://112.245.125.45:1554/iptv/Tvod/iptv/001/001/ch25092214081313070909.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",江苏卫视4K
@@ -251,6 +279,10 @@ http://192.168.10.1:5140/rtp/239.253.248.164:8000?fcc=124.132.240.66:15970
 http://192.168.10.1:5140/rtp/239.253.248.71:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="NBL" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/重温经典影视.png",NBL
 http://192.168.10.1:5140/rtp/239.253.248.81:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="财富天下" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/财富天下.png",财富天下
+http://192.168.10.1:5140/rtp/239.253.248.147:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="九台联播" group-title="其他频道",九台联播
+http://192.168.10.1:5140/rtp/239.253.248.167:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="山东经济广播" group-title="其他频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东经济广播.png" catchup="default" catchup-source="rtsp://112.245.125.42:1554/iptv/Tvod/iptv/001/001/ch24040915081276788638.rsc?tvdr=${(b)yyyyMMddHHmmss}GMT-${(e)yyyyMMddHHmmss}GMT&r2h-seek-offset=-28800",山东经济广播
 http://192.168.10.1:5140/rtp/239.253.248.166:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="谍战剧场" group-title="轮播频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/谍战剧场.png",谍战剧场
