@@ -151,8 +151,6 @@ http://222.85.69.6/TVOD/88888888/224/3221227009/index.m3u8
 http://222.85.69.6/PLTV/88888888/224/3221227051/index.m3u8
 #EXTINF:-1 tvg-name="河南戏曲频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/梨园.png" group-title="河南频道",河南戏曲频道
 http://222.85.69.6/PLTV/88888888/224/3221226996/index.m3u8
-#EXTINF:-1 tvg-name="晴彩中原" group-title="河南频道",晴彩中原
-http://222.85.69.6/PLTV/88888888/224/3221226993/index.m3u8
 #EXTINF:-1 tvg-name="河南法治频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/河南/河南法治.png" group-title="河南频道",河南法治频道
 http://222.85.69.6/PLTV/88888888/224/3221226991/index.m3u8
 #EXTINF:-1 tvg-name="河南公共频道" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/河南/河南公共.png" group-title="河南频道",河南公共频道
@@ -183,10 +181,6 @@ http://222.85.69.6/PLTV/88888888/224/3221227066/index.m3u8?icpid=88888888&servic
 http://222.85.69.6/PLTV/88888888/224/3221227063/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-name="郑州都市生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/河南/郑州都市生活.png" group-title="河南频道",郑州都市生活
 http://222.85.69.6/PLTV/88888888/224/3221227060/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-name="郑州教育台" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/河南/郑州教育.png" group-title="河南频道",郑州教育台
-http://222.85.69.6/PLTV/88888888/224/3221227315/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-name="移动戏曲" group-title="数字频道",移动戏曲
-http://222.85.69.6/PLTV/88888888/224/3221226990/index.m3u8
 #EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/金鹰纪实.png" group-title="数字频道",金鹰纪实
 http://222.85.69.6/PLTV/88888888/224/3221227154/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-name="多彩文体4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/多彩文体4K.png" group-title="数字频道",多彩文体4K
@@ -261,5 +255,15 @@ http://222.85.69.6/PLTV/88888888/224/3221227083/10000100000000060000000001801785
 http://222.85.69.6/PLTV/88888888/224/3221227007/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/深圳卫视4K.png" group-title="河南电信4K",深圳卫视4K
 http://222.85.69.6/PLTV/88888888/224/3221227260/371125761.smil/index.m3u8?fmt=ts2hls&servicetype=1
+#EXTINF:-1 tvg-name="重庆卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/重庆卫视4K.png" group-title="河南电信4K",重庆卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227342/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="天津卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/天津卫视4K.png" group-title="河南电信4K",天津卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227284/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="辽宁卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/辽宁卫视4K.png" group-title="河南电信4K",辽宁卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227339/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="江西卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/江西卫视4K.png" group-title="河南电信4K",江西卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227287/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="贵州卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/贵州卫视4K.png" group-title="河南电信4K",贵州卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227283/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-name="CCTV4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV4K.png" group-title="河南电信4K",CCTV4K
 http://222.85.69.6/PLTV/88888888/224/3221227244/index.m3u8
